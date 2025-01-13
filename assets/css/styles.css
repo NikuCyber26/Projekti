@@ -1,0 +1,196 @@
+img {
+    max-width: 150px; /* Default width for CV photo */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 0%; /* Make the image circular */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: transform 0.3s; /* Smooth transition for hover effects */
+}
+
+img:hover {
+    transform: scale(1.05); /* Slightly enlarge the image on hover */
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: black;
+    background-color: white;
+}
+
+header {
+    background-color: white;
+    color: black;
+    padding: 2%;
+    text-align: center;
+    
+}
+.navmenu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; /* Center the buttons horizontally */
+    background-color: black; 
+    border-radius: 10px; 
+    padding: 10px; /* Add some padding for better spacing */
+    margin: 0 auto; /* Center the navmenu */
+    text-size-adjust: 100%;
+    gap: 10px; /* Add gap between buttons for better spacing */
+    max-width: 1200px; /* Limit the maximum width */
+    width: 100%; /* Ensure it takes full width up to the max-width */
+}
+
+.navmenu button {
+    background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.5); /* Semi-transparent border */
+    border-radius: 4px; 
+    color: white; 
+    padding: 10px 10px; 
+    text-align: center; 
+    text-decoration: none; 
+    display: inline-block;
+    font-size: 16px; 
+    margin-right: 5px;
+    margin-left: 5px;
+    cursor: pointer; 
+    height: auto;
+    width: auto; 
+    backdrop-filter: blur(10px); /* Blur effect */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
+}
+
+.navmenu button:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Slightly more opaque on hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Slightly larger shadow on hover */
+}
+
+   
+
+.navmenu a:hover {
+    background-color: grey;
+    color: black;
+}
+
+p small i {
+    color: grey;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px auto;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 80%; /* Adjust width as needed */
+    max-width: 1200px; /* Maximum width */
+    transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
+}
+
+body h2
+{
+    color: rgb(5, 105, 135);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    width: 100%; /* Ensure it takes full width */
+    max-width: 1200px; /* Limit the maximum width */
+    margin-left: auto; /* Center the h3 element */
+    margin-right: auto; /* Center the h3 element */
+}
+
+body h3 {
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    width: 100%; /* Ensure it takes full width */
+    max-width: 1200px; /* Limit the maximum width */
+    margin-left: auto; /* Center the h3 element */
+    margin-right: auto; /* Center the h3 element */
+}
+
+
+p 
+{
+    color: black;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0;
+    text-align: left;
+    width: 100%; /* Ensure it takes full width */
+    max-width: 1200px; /* Limit the maximum width */
+    margin-left: auto; /* Center the h3 element */
+    margin-right: auto; /* Center the h3 element */
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%; /* Adjust width as needed */
+    max-width: 1200px; /* Maximum width */
+}
+/* General section styles */
+section {
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 80%; /* Adjust width as needed */
+    max-width: 1200px; /* Maximum width */
+    transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
+}
+
+/* Specific section styles */
+#home {
+    background-color: lightblue;
+}
+
+#about {
+    background-color: lightgreen;
+}
+
+#experience {
+    background-color: lightcoral;
+}
+
+#education {
+    background-color: lightgoldenrodyellow;
+}
+
+#skills {
+    background-color: lightpink;
+}
+
+#personal-skills {
+    background-color: lightcyan;
+}
+
+#contact {
+    background-color: lightseagreen;
+}
+
+#additional-info {
+    background-color: lightsteelblue;
+}
+
+#address {
+    background-color: lightyellow;
+}
