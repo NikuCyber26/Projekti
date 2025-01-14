@@ -194,8 +194,8 @@ footer p
         margin-top: 10px; /* Adjust margin for better spacing */
     }
     .social-icons a img {
-        width: 20px; /* Reduce the size for mobile */
-        height: 20px; /* Reduce the size for mobile */
+        width: 10px; /* Reduce the size for mobile */
+        height: 10px; /* Reduce the size for mobile */
     }
 }
 
