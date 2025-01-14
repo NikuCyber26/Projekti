@@ -177,8 +177,8 @@ footer p
 }
 
 .social-icons a img {
-    width: 30px; /* Adjust the size as needed */
-    height: 30px; /* Adjust the size as needed */
+    width: 20px; /* Adjust the size as needed */
+    height: 20px; /* Adjust the size as needed */
     filter: grayscale(100%); /* Make the icons monochrome */
     transition: filter 0.3s;
 }
