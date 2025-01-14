@@ -194,8 +194,8 @@ footer p
         margin-top: 10px; /* Adjust margin for better spacing */
     }
     .social-icons a img {
-        width: 10px; /* Reduce the size for mobile */
-        height: 10px; /* Reduce the size for mobile */
+        width: 20px; /* Reduce the size for mobile */
+        height: 20px; /* Reduce the size for mobile */
     }
 }
 
@@ -205,7 +205,7 @@ section {
     margin: 20px auto;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-    width: 100%; /* Adjust width as needed */
+    width: 90%; /* Adjust width as needed */
     max-width: 1200px; /* Maximum width */
     transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
 }
@@ -279,7 +279,6 @@ section {
     margin-right: 0px; /* Adjust this value as needed */
     transition: transform 0.3s; /* Smooth transition for hover effects */
     display: inline-block; /* Align horizontally with text */
-}
 }
 
 #download a img:hover {
