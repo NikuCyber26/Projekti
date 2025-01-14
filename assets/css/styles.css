@@ -1,17 +1,4 @@
-img {
-    max-width: 150px; /* Default width for CV photo */
-    height: auto;
-    display: block;
-    margin: 0 auto;
-    border-radius: 0%; /* Make the image circular */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-    transition: transform 0.3s; /* Smooth transition for hover effects */
-}
-
-img:hover {
-    transform: scale(1.05); /* Slightly enlarge the image on hover */
-}
-
+/* General styles */
 html, body {
     margin: 0;
     padding: 0;
@@ -27,13 +14,34 @@ body {
     background-color: white;
 }
 
+/* Image styles */
+img {
+    max-width: 150px; /* Default width for CV photo */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 0%; /* Make the image circular */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: transform 0.3s; /* Smooth transition for hover effects */
+}
+
+img:hover {
+    transform: scale(1.05); /* Slightly enlarge the image on hover */
+}
+
+/* Header styles */
 header {
     background-color: white;
     color: black;
     padding: 2%;
     text-align: center;
-    
 }
+
+.header {
+    text-align: center;
+}
+
+/* Navigation menu styles */
 .navmenu {
     display: flex;
     flex-direction: row;
@@ -43,7 +51,6 @@ header {
     border-radius: 10px; 
     padding: 10px; /* Add some padding for better spacing */
     margin: 0 auto; /* Center the navmenu */
-    text-size-adjust: 100%;
     gap: 10px; /* Add gap between buttons for better spacing */
     max-width: 1200px; /* Limit the maximum width */
     width: 100%; /* Ensure it takes full width up to the max-width */
@@ -59,11 +66,8 @@ header {
     text-decoration: none; 
     display: inline-block;
     font-size: 16px; 
-    margin-right: 5px;
-    margin-left: 5px;
+    margin: 0 5px;
     cursor: pointer; 
-    height: auto;
-    width: auto; 
     backdrop-filter: blur(10px); /* Blur effect */
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
     transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
@@ -74,17 +78,12 @@ header {
     box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Slightly larger shadow on hover */
 }
 
-   
-
 .navmenu a:hover {
     background-color: grey;
     color: black;
 }
 
-p small i {
-    color: grey;
-}
-
+/* Main content styles */
 main {
     display: flex;
     flex-direction: column;
@@ -100,16 +99,15 @@ main {
     transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
 }
 
-body h2
-{
+/* Text styles */
+body h2 {
     color: rgb(5, 105, 135);
     margin: 0;
     padding: 0;
     text-align: center;
     width: 100%; /* Ensure it takes full width */
     max-width: 1200px; /* Limit the maximum width */
-    margin-left: auto; /* Center the h3 element */
-    margin-right: auto; /* Center the h3 element */
+    margin: 0 auto; /* Center the h2 element */
 }
 
 body h3 {
@@ -119,13 +117,10 @@ body h3 {
     text-align: left;
     width: 100%; /* Ensure it takes full width */
     max-width: 1200px; /* Limit the maximum width */
-    margin-left: auto; /* Center the h3 element */
-    margin-right: auto; /* Center the h3 element */
+    margin: 0 auto; /* Center the h3 element */
 }
 
-
-p 
-{
+p {
     color: black;
     font-size: 16px;
     line-height: 1.6;
@@ -133,10 +128,14 @@ p
     text-align: left;
     width: 100%; /* Ensure it takes full width */
     max-width: 1200px; /* Limit the maximum width */
-    margin-left: auto; /* Center the h3 element */
-    margin-right: auto; /* Center the h3 element */
+    margin: 0 auto; /* Center the paragraph */
 }
 
+p small i {
+    color: grey;
+}
+
+/* Footer styles */
 footer {
     background-color: black;
     color: white;
@@ -147,7 +146,8 @@ footer {
     width: 80%; /* Adjust width as needed */
     max-width: 1200px; /* Maximum width */
 }
-/* General section styles */
+
+/* Section styles */
 section {
     padding: 20px;
     margin: 20px auto;
@@ -183,14 +183,43 @@ section {
     background-color: lightcyan;
 }
 
-#contact {
-    background-color: lightseagreen;
-}
-
 #additional-info {
     background-color: lightsteelblue;
 }
 
 #address {
     background-color: lightyellow;
+}
+
+#contact {
+    background-color: lightseagreen;
+}
+
+.quote {
+    margin-top: -10px; /* Adjust this value as needed */
+}
+
+.quote p {
+    display: inline-block;
+    margin: 0;
+    font-size: 0.8em; /* Adjust the font size as needed */
+}
+
+/* Responsive styles for devices with width less than 600px */
+@media (max-width: 600px) {
+    .header {
+        text-align: center;
+    }
+    .navmenu {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navmenu button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    .profile-img img {
+        width: 100px;
+        height: auto;
+    }
 }
