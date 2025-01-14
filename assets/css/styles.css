@@ -205,7 +205,7 @@ section {
     margin: 20px auto;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-    width: 60%; /* Adjust width as needed */
+    width: 100%; /* Adjust width as needed */
     max-width: 1200px; /* Maximum width */
     transition: background-color 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
 }
