@@ -187,6 +187,18 @@ footer p
     filter: grayscale(0%); /* Remove grayscale on hover */
 }
 
+/* Responsive styles for social icons */
+@media (max-width: 600px) {
+    .social-icons {
+        justify-content: center; /* Center the icons on mobile */
+        margin-top: 10px; /* Adjust margin for better spacing */
+    }
+    .social-icons a img {
+        width: 20px; /* Reduce the size for mobile */
+        height: 20px; /* Reduce the size for mobile */
+    }
+}
+
 /* Section styles */
 section {
     padding: 20px;
