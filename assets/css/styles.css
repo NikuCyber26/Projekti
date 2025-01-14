@@ -88,10 +88,9 @@ header {
 }
 
 /* Main content styles */
-main, section, footer 
-{
-    padding: auto;
-    margin: auto auto;
+main, section, footer {
+    padding: 20px;
+    margin: 20px auto;
     background-color: rgba(255, 255, 255, 0.8);
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
