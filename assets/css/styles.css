@@ -58,7 +58,7 @@ header {
     justify-content: center;
     background-color: black;
     border-radius: 10px;
-    padding: 10px;
+    padding: 5px;
     margin: 0 auto;
     gap: 10px;
     max-width: 1200px;
@@ -75,7 +75,7 @@ header {
     text-decoration: none;
     display: inline-block;
     font-size: 16px;
-    margin: 0 5px;
+    margin: 2.5px 2.5px;
     cursor: pointer;
     backdrop-filter: blur(10px);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -90,7 +90,7 @@ header {
 /* Main content styles */
 main, section, footer {
     padding: 20px;
-    margin: 20px auto;
+    margin: auto auto;
     background-color: rgba(255, 255, 255, 0.8);
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -167,6 +167,7 @@ footer p {
 @media (max-width: 600px) {
     .header {
         text-align: center;
+        align-items: center;
     }
     .navmenu {
         flex-direction: column;
@@ -175,18 +176,24 @@ footer p {
     .navmenu button {
         width: 100%;
         margin: 5px 0;
+        align-items: center;
     }
     .profile-img img {
         width: 100px;
         height: auto;
+        align-items: center;
     }
     .social-icons {
         justify-content: center;
         margin-top: 10px;
+        align-items: center;
+        height: auto;
     }
     .social-icons a img {
         width: 20px;
         height: 20px;
+        align-items: center;
+        height: auto;
     }
 }
 
