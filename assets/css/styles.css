@@ -1,11 +1,13 @@
         /* Reset and base styles */
-        *, *::before, *::after {
+        *, *::before, *::after 
+        {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
 
-        body {
+        body 
+        {
             font-family: Arial, Helvetica, sans-serif;
             font-size: 16px;
             line-height: 1.6;
@@ -14,16 +16,19 @@
         }
 
         /* Header styles */
-        .header {
-            padding: 2rem 0;
+        .header 
+        {
+            padding: 32px 0;
             text-align: center;
         }
 
-        .profile-img {
-            margin-bottom: 1rem;
+        .profile-img 
+        {
+            margin-bottom: 16px;
         }
 
-        .profile-img img {
+        .profile-img img 
+        {
             width: 150px;
             height: auto;
             max-width: 150px; /* Default width for CV photo */
@@ -33,12 +38,14 @@
             transition: transform 0.3s;
         }
 
-        .profile-img img:hover {
+        .profile-img img:hover 
+        {
             transform: scale(1.05);
         }
 
         /* Navigation menu */
-        .navmenu {
+        .navmenu 
+        {
             display: flex;
             flex-direction: row;
             align-items: center;
@@ -48,22 +55,24 @@
             margin: 0 auto; /* Center the navmenu */
             border-radius: 10px;
             flex-wrap: line;
-            gap: 10px   ;
+            gap: 10px;
             max-width: 1200px;
             width: 100%; 
         }
 
-        .navmenu button {
+        .navmenu button 
+        {
             background-color: rgba(255, 255, 255, 0.2);
             border: 1px solid rgba(255, 255, 255, 0.5);
             border-radius: 4px;
             color: white;
-            padding: 0.75rem 1.25rem;
+            padding: 12px 20px;
             cursor: pointer;
             transition: all 0.3s;
         }
 
-        .navmenu button:hover {
+        .navmenu button:hover 
+        {
             background-color: grey;
             color: black;
         }
@@ -71,14 +80,14 @@
         /* Main content */
         main {
             max-width: 1200px;
-            margin: 2rem auto;
-            padding: 0 1rem;
+            margin: 32px auto;
+            padding: 0 16px;
         }
 
         section {
             border-radius: 10px;
-            padding: 2rem;
-            margin-bottom: 2rem;
+            padding: 32px;
+            margin-bottom: 32px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
 
@@ -96,19 +105,19 @@
         /* Headers */
         h2 {
             color: rgb(5, 105, 135);
-            margin-bottom: 1.5rem;
+            margin-bottom: 24px;
             text-align: center;
         }
 
         h3 {
             color: rgb(0, 0, 0);
-            margin: 1rem 0;
+            margin: 16px 0;
         }
 
         /* Experience items */
         .experience-item {
-            margin-bottom: 1.5rem;
-            padding: 1rem;
+            margin-bottom: 24px;
+            padding: 16px;
             background: rgba(255, 255, 255, 0.5);
             border-radius: 8px;
         }
@@ -116,12 +125,12 @@
         /* Lists */
         ul {
             list-style-position: inside;
-            padding-left: 1rem;
-            margin: 1rem 0;
+            padding-left: 16px;
+            margin: 16px 0;
         }
 
         li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 8px;
         }
 
         /* Contact section */
@@ -133,8 +142,8 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 1.5rem;
-            margin-top: 1.5rem;
+            gap: 24px;
+            margin-top: 24px;
         }
 
         .social-icons a img {
@@ -154,8 +163,8 @@
             background-color: darkslategray;
             color: whitesmoke;
             text-align: center;
-            padding: 1.5rem;
-            margin: 2rem auto;
+            padding: 24px;
+            margin: 32px auto;
             border-radius: 10px;
             width: 80%;
             max-width: 1200px;
@@ -164,13 +173,11 @@
         /* Quote style */
         .quote {
             font-style: italic;
-            margin: 1rem 0;
+            margin: 16px 0;
             margin-top: -10px; /* Adjust this value as needed */
             margin-bottom: 30px;
             opacity: 0.8;
         }
-
-        
 
         /* Download section */
         #download {
@@ -181,8 +188,8 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 1rem;
-            margin: 1rem 0;
+            gap: 16px;
+            margin: 16px 0;
         }
 
         #download img {
@@ -199,27 +206,27 @@
         /* Responsive design */
         @media (max-width: 768px) {
             .navmenu {
-                flex-direction: column;
-                padding: 0.5rem;
+            flex-direction: column;
+            padding: 8px;
             }
 
             .navmenu button {
-                width: 100%;
-                margin: 0.25rem 0;
+            width: 100%;
+            margin: 4px 0;
             }
 
             section {
-                padding: 1rem;
+            padding: 16px;
             }
 
             .social-icons {
-                gap: 1rem;
+            gap: 16px;
             }
         }
 
         /* Fix image spacing in sections */
         section img {
-            margin: 1rem auto;
+            margin: 16px auto;
         }
 
         /* Improved link styles */
