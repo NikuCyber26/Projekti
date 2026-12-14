@@ -155,7 +155,7 @@ Mos harro të vendosësh fotot, CV-në dhe të dhënat e tua. Ato të miat janë
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kreshnik-kamolli-394650b0/)
 [![E-mail](https://img.shields.io/badge/E--mail-056987?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:kreshnik.kamolli@proton.me)
-[![Cyberilly](https://img.shields.io/badge/Cyberilly.com-e63946?style=for-the-badge&logo=shield&logoColor=white)](https://www.cyberilly.com)
+[![Cyberilly](https://img.shields.io/badge/Cyberilly.com-e63946?style=for-the-badge&logo=shield&logoColor=white)](https://nikucyber26.github.io/cyberilly/)
 
 <sub>Kodi i faqes (HTML, CSS dhe JavaScript) mund të përdoret lirisht si shembull. Fotot, CV-ja dhe tekstet janë personale.</sub>
 
