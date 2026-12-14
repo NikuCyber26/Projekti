@@ -656,7 +656,7 @@
                     <div class="col-lg-7">
                         <div class="forma-karte">
                             <form id="formaKontaktit" class="needs-validation" novalidate
-                                  action="https://formsubmit.co/kreshnik.kamolli@proton.me" method="POST">
+                                  action="https://api.web3forms.com/submit" method="POST">
                                 <div class="forma-koka">
                                     <span class="ikona-rreth"><i class="bi bi-send" aria-hidden="true"></i></span>
                                     <div>
@@ -714,24 +714,29 @@
                                     </div>
                                 </div>
 
-                                <!-- Kundër spam-it: kjo fushë nuk duket, njerëzit nuk e mbushin -->
-                                <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
-                                <input type="hidden" name="_subject" value="Mesazh i ri nga faqja juaj">
-                                <input type="hidden" name="_template" value="table">
-                                <input type="hidden" name="_next" value="https://nikucyber26.github.io/Projekti/#contact">
+                                <!-- Web3Forms: çelësi i formës është publik nga natyra; e-maili im nuk shfaqet në kod -->
+                                <input type="hidden" name="access_key" value="45bedd43-5bea-4449-bff9-465ac29f8e3d">
+                                <input type="hidden" name="subject" value="Mesazh i ri nga faqja juaj">
+                                <input type="hidden" name="from_name" value="Faqja CV - Kreshnik Kamolli">
+                                <input type="hidden" name="redirect" value="https://nikucyber26.github.io/Projekti/#contact">
+                                <!-- Kundër spam-it: kjo kuti nuk duket, njerëzit nuk e shënojnë -->
+                                <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                                 <button type="submit" class="btn btn-kryesor btn-lg w-100 mt-4" id="dergoButoni">
                                     <span class="teksti-normal"><i class="bi bi-send me-2" aria-hidden="true"></i>Dërgo mesazhin</span>
                                     <span class="teksti-duke d-none"><span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>Po dërgohet...</span>
                                 </button>
                                 <p class="small opacity-75 text-center mt-3 mb-0">
-                                    <i class="bi bi-lock me-1" aria-hidden="true"></i>Mesazhi dërgohet te e-maili im përmes shërbimit FormSubmit.
+                                    <i class="bi bi-lock me-1" aria-hidden="true"></i>Mesazhi dërgohet te e-maili im përmes shërbimit Web3Forms.
                                     Të dhënat tuaja përdoren vetëm që t'ju kthej përgjigje.
                                 </p>
                                 <div class="alert alert-danger mt-3 mb-0 d-none" id="gabimi" role="alert">
-                                    Mesazhi nuk u dërgua. Provoni përsëri, ose më shkruani në
-                                    <a href="https://wa.me/355692868686" target="_blank" rel="noopener" class="alert-link">WhatsApp</a> ose në
-                                    <a href="mailto:kreshnik.kamolli@proton.me" class="alert-link">e-mail</a>.
+                                    <p class="mb-2"><strong>Mesazhi nuk u dërgua.</strong> Mos u shqetësoni, nuk ka humbur:
+                                        hapeni në e-mailin tuaj, të shkruar gati, ose më shkruani në WhatsApp.</p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a href="mailto:kreshnik.kamolli@proton.me" class="btn btn-sm btn-danger" id="hapEmailin"><i class="bi bi-envelope me-1" aria-hidden="true"></i>Hape në e-mail</a>
+                                        <a href="https://wa.me/355692868686" target="_blank" rel="noopener" class="btn btn-sm btn-outline-danger" id="hapWhatsApp"><i class="bi bi-whatsapp me-1" aria-hidden="true"></i>WhatsApp</a>
+                                    </div>
                                 </div>
                             </form>
 

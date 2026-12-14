@@ -78,7 +78,7 @@ Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
 | **Bootstrap Icons** | Të gjitha ikonat. |
 | **CSS** (`assets/css/styles.css`) | Ngjyrat, tema e errët dhe pjesët e veçanta. Të gjitha ngjyrat janë në krye të skedarit. |
 | **JavaScript** (`assets/js/faqja.js`) | 11 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi, forma e kontaktit. |
-| **FormSubmit** | E përcjell mesazhin e formës te e-maili, pa server dhe pa llogari. |
+| **Web3Forms** | E përcjell mesazhin e formës te e-maili, pa server. Nëse shërbimi nuk përgjigjet, mesazhi hapet gati në e-mailin e vizitorit. |
 | **GitHub Pages** | Hostimi, falas. |
 
 Bootstrap merret nga CDN-ja jsDelivr me kontroll integriteti (`integrity`), që shfletuesi ta refuzojë nëse dikush e ndryshon skedarin.

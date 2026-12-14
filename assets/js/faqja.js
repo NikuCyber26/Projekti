@@ -170,8 +170,10 @@
     });
 
     /* ---------- 10. Forma e kontaktit ----------
-       Mesazhi dërgohet pa u larguar nga faqja (fetch), te shërbimi FormSubmit,
-       që e përcjell te e-maili. Pa JavaScript, forma dërgohet në mënyrën e zakonshme. */
+       Mesazhi dërgohet pa u larguar nga faqja (fetch), te shërbimi Web3Forms,
+       që e përcjell te e-maili. Pa JavaScript, forma dërgohet në mënyrën e zakonshme.
+       Nëse shërbimi nuk përgjigjet, vizitori e hap mesazhin në e-mailin e vet,
+       të shkruar gati, që të mos humbasë asgjë. */
     var forma = document.getElementById('formaKontaktit');
     if (forma && window.fetch) {
         var sukses = document.getElementById('sukses');
@@ -205,19 +207,37 @@
 
             var te = {};
             new FormData(forma).forEach(function (vlera, emri) { te[emri] = vlera; });
-            if (te._honey) return; // spam
-            te._subject = 'Mesazh nga faqja: ' + te.Tema + ' (' + te.Emri + ')';
-            delete te._next;
+            if (te.botcheck) return; // spam
+            delete te.botcheck;
+            delete te.redirect;
+            te.subject = 'Mesazh nga faqja: ' + te.Tema + ' (' + te.Emri + ')';
+            te.from_name = te.Emri + ' (nga faqja)';
+
+            // Rezerva: i njëjti mesazh, gati për t'u hapur në e-mail
+            var trupi = 'Tema: ' + te.Tema + '\n' +
+                'Emri: ' + te.Emri + '\n' +
+                (te.Telefoni ? 'Telefoni: ' + te.Telefoni + '\n' : '') +
+                (te.Kompania ? 'Kompania: ' + te.Kompania + '\n' : '') +
+                '\n' + te.Mesazhi;
+            document.getElementById('hapEmailin').href = 'mailto:kreshnik.kamolli@proton.me' +
+                '?subject=' + encodeURIComponent(te.subject) + '&body=' + encodeURIComponent(trupi);
+            document.getElementById('hapWhatsApp').href = 'https://wa.me/355692868686?text=' +
+                encodeURIComponent('Përshëndetje Kreshnik, jam ' + te.Emri + '. ' + te.Mesazhi);
+
+            // Nëse shërbimi nuk përgjigjet brenda 25 sekondash, kalojmë te rezerva
+            var nderprerja = window.AbortController ? new AbortController() : null;
+            var afati = setTimeout(function () { if (nderprerja) nderprerja.abort(); }, 25000);
 
             duke(true);
-            fetch(forma.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+            fetch(forma.action, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                body: JSON.stringify(te)
+                body: JSON.stringify(te),
+                signal: nderprerja ? nderprerja.signal : undefined
             })
                 .then(function (p) { return p.json(); })
                 .then(function (r) {
-                    if (String(r.success) !== 'true') throw new Error(r.message || 'gabim');
+                    if (r.success !== true && String(r.success) !== 'true') throw new Error(r.message || 'gabim');
                     forma.classList.add('d-none');
                     sukses.classList.remove('d-none');
                     sukses.focus();
@@ -225,7 +245,7 @@
                 .catch(function () {
                     gabimi.classList.remove('d-none');
                 })
-                .then(function () { duke(false); });
+                .then(function () { clearTimeout(afati); duke(false); });
         });
 
         document.getElementById('mesazhiRi').addEventListener('click', function () {
