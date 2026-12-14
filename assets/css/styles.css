@@ -994,6 +994,201 @@ a.kontakt-karte:hover {
     background: #fff;
 }
 
+/* ---------- 12b. Elementet grafike të teknologjisë ----------
+   Rrjeti në krye, kornizat e skanerit te fotoja, kursori pas rolit,
+   qarqet elektronike në seksionet gri dhe sinjali në fund të faqes. */
+
+/* Rrjeti me nyje që lëvizin (vizatohet nga faqja.js) */
+.hero-rrjeti {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(100deg, rgba(0, 0, 0, .25) 0%, rgba(0, 0, 0, .55) 40%, #000 75%);
+    mask-image: linear-gradient(100deg, rgba(0, 0, 0, .25) 0%, rgba(0, 0, 0, .55) 40%, #000 75%);
+}
+
+.hero > .container {
+    z-index: 1;
+}
+
+/* Kënde si te ekrani i një skaneri rreth fotos */
+.hud-kende {
+    --ngjyra: rgba(159, 230, 216, .9);
+    --gjatesia: 30px;
+    --trashesia: 2px;
+    position: absolute;
+    inset: -28px;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(var(--ngjyra), var(--ngjyra)) top left / var(--gjatesia) var(--trashesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) top left / var(--trashesia) var(--gjatesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) top right / var(--gjatesia) var(--trashesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) top right / var(--trashesia) var(--gjatesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) bottom left / var(--gjatesia) var(--trashesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) bottom left / var(--trashesia) var(--gjatesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) bottom right / var(--gjatesia) var(--trashesia),
+        linear-gradient(var(--ngjyra), var(--ngjyra)) bottom right / var(--trashesia) var(--gjatesia);
+    background-repeat: no-repeat;
+}
+
+/* Vija e skanerit që kalon butë mbi foto */
+.foto-korniza::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    left: 4%;
+    right: 4%;
+    top: 4%;
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, transparent, rgba(159, 230, 216, .95), transparent);
+    box-shadow: 0 0 14px 3px rgba(34, 195, 166, .45);
+    opacity: .75;
+    pointer-events: none;
+    animation: skano 6s ease-in-out infinite;
+}
+
+@keyframes skano {
+    0%, 100% { top: 4%; }
+    50% { top: 95%; }
+}
+
+@media (max-width: 575.98px) {
+    .hud-kende { inset: -18px; --gjatesia: 22px; }
+}
+
+/* Kursori që pulson pas rolit, si në terminal */
+.hero .roli::after {
+    content: "";
+    display: inline-block;
+    width: .5em;
+    height: 1.05em;
+    margin-left: .3em;
+    vertical-align: -.15em;
+    background: #9fe6d8;
+    opacity: .85;
+    animation: kursori 1.1s steps(1) infinite;
+}
+
+@keyframes kursori {
+    50% { opacity: 0; }
+}
+
+/* Titujt e vegjël të seksioneve, me shkrim kodi */
+.mbititull {
+    font-family: ui-monospace, "Cascadia Code", "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+    letter-spacing: .1em;
+}
+
+.mbititull::before {
+    content: "//";
+    margin-right: .45em;
+    color: var(--kk-theks);
+}
+
+/* Shifrat: vijë e hollë drite sipër çdo karte */
+.shifra {
+    position: relative;
+    overflow: hidden;
+}
+
+.shifra::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 18%;
+    right: 18%;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: linear-gradient(90deg, transparent, var(--kk-theks), transparent);
+}
+
+/* Qarqe elektronike të zbehta në cepat e seksioneve gri */
+.seksion-gri {
+    position: relative;
+    overflow: hidden;
+}
+
+.seksion-gri > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.seksion-gri::before,
+.seksion-gri::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background-color: var(--kk-kryesor);
+    opacity: .1;
+    pointer-events: none;
+    -webkit-mask: url("../img/qarku.svg") no-repeat center / contain;
+    mask: url("../img/qarku.svg") no-repeat center / contain;
+}
+
+.seksion-gri::before {
+    top: 0;
+    right: 0;
+}
+
+.seksion-gri::after {
+    bottom: 0;
+    left: 0;
+    transform: rotate(180deg);
+}
+
+[data-bs-theme="dark"] .seksion-gri::before,
+[data-bs-theme="dark"] .seksion-gri::after {
+    opacity: .14;
+}
+
+@media (max-width: 767.98px) {
+    .seksion-gri::before,
+    .seksion-gri::after {
+        width: 260px;
+        height: 260px;
+        opacity: .07;
+    }
+}
+
+/* Fundi: vijë drite me një sinjal që kalon */
+.fundi {
+    position: relative;
+    overflow: hidden;
+}
+
+.fundi::before,
+.fundi::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    height: 1px;
+    pointer-events: none;
+}
+
+.fundi::before {
+    left: 0;
+    right: 0;
+    background: linear-gradient(90deg, transparent, rgba(34, 195, 166, .45), transparent);
+}
+
+.fundi::after {
+    left: -160px;
+    width: 160px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #5be3c8, transparent);
+    box-shadow: 0 0 10px rgba(91, 227, 200, .8);
+    animation: sinjali 7s linear infinite;
+}
+
+@keyframes sinjali {
+    to { transform: translateX(calc(100vw + 160px)); }
+}
+
 /* ---------- 13. Shfaqja e butë kur bën scroll (e shton faqja.js) ---------- */
 .zbulohet {
     opacity: 0;
