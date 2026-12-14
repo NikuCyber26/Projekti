@@ -8,10 +8,12 @@ This project is a simple, responsive website created without the use of Bootstra
 Projekti
 ├── assets
 │   ├── css
-│   │   └── styles.css
-│   ├── img
-│       └── my-profile-img.jpg
-├── website.html
+│   │   └── styles.css      (one stylesheet for both pages)
+│   ├── cv                  (CV as PDF)
+│   ├── icons
+│   └── img
+├── index.html              (CV)
+├── portfolio.html          (projects and certificates)
 └── README.md
 ```
 
