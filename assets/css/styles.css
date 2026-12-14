@@ -1,14 +1,49 @@
-/* Kreshnik Kamolli - CV dhe Portofoli (pa JavaScript, pa Bootstrap) */
+/* Kreshnik Kamolli - CV dhe Portofoli
+   Pa JavaScript dhe pa Bootstrap: vetem HTML dhe ky skedar. */
 
 :root {
-    --kryesore: rgb(5, 105, 135);
-    --kryesore-erret: rgb(3, 58, 75);
+    --kryesore: #056987;
+    --kryesore-erret: #033a4b;
+    --butoni: #056987;
+    --butoni-erret: #034b61;
+    --theksi: #f2b134;
     --sfondi: #f3f6f8;
     --karta: #ffffff;
     --teksti: #1f2933;
     --teksti-dyte: #52606d;
     --vija: #e1e7ec;
-    --hije: 0 2px 4px rgba(15, 30, 45, 0.06), 0 8px 24px rgba(15, 30, 45, 0.06);
+    --etiketa: #e6f1f5;
+    --etiketa-teksti: #034b61;
+    --hije: 0 1px 3px rgba(15, 30, 45, 0.06), 0 8px 24px rgba(15, 30, 45, 0.07);
+    color-scheme: light dark;
+}
+
+/* Modaliteti i erret, sipas telefonit ose kompjuterit */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --kryesore: #4fb3d1;
+        --kryesore-erret: #0b2733;
+        --sfondi: #0f1720;
+        --karta: #17222d;
+        --teksti: #e5ebf0;
+        --teksti-dyte: #a3b1bd;
+        --vija: #2a3a48;
+        --etiketa: #1d3442;
+        --etiketa-teksti: #bfe3ef;
+        --hije: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .social-icons a {
+        background-color: #e5ebf0 !important;
+    }
+
+    .btn-bardhe {
+        color: #034b61;
+    }
+
+    .header {
+        background: linear-gradient(135deg, #075a73 0%, #06202b 100%) !important;
+    }
 }
 
 *, *::before, *::after {
@@ -27,6 +62,7 @@ body {
     line-height: 1.65;
     color: var(--teksti);
     background-color: var(--sfondi);
+    -webkit-text-size-adjust: 100%;
 }
 
 img {
@@ -43,49 +79,166 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Koka e faqes */
+:focus-visible {
+    outline: 3px solid var(--theksi);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* Lidhja per tastieren: "Kalo te permbajtja" */
+.kalo {
+    position: absolute;
+    left: 12px;
+    top: -60px;
+    z-index: 20;
+    background: var(--karta);
+    color: var(--teksti);
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+.kalo:focus {
+    top: 12px;
+}
+
+/* ---------- Koka ---------- */
 .header {
     background: linear-gradient(135deg, var(--kryesore) 0%, var(--kryesore-erret) 100%);
     color: #fff;
-    text-align: center;
-    padding: 48px 16px 40px;
+    padding: 56px 16px 48px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero .profile-img img {
+    width: 180px;
+    height: 180px;
 }
 
 .profile-img img {
+    display: block;
     width: 160px;
     height: 160px;
     object-fit: cover;
     object-position: center 20%;
     border-radius: 50%;
-    border: 4px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    border: 4px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin: 0 auto;
 }
 
 .header h1 {
-    font-size: 2.3rem;
-    line-height: 1.2;
-    margin-top: 16px;
-    letter-spacing: 0.5px;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    letter-spacing: 0.3px;
+}
+
+.i-hapur {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin-bottom: 12px;
+}
+
+.pika {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #3ddc84;
+    box-shadow: 0 0 0 4px rgba(61, 220, 132, 0.25);
 }
 
 .tagline {
     margin-top: 6px;
-    font-size: 1.05rem;
+    font-size: 1.12rem;
     opacity: 0.95;
 }
 
 .quote {
-    margin-top: 10px;
+    margin-top: 8px;
     font-style: italic;
-    opacity: 0.8;
+    opacity: 0.78;
 }
 
-/* Menuja */
+.hero-butonat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+/* ---------- Butonat ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-color: var(--butoni);
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.2s, transform 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--butoni-erret);
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.btn img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.btn-bardhe {
+    background-color: #fff;
+    color: #034b61;
+}
+
+.btn-bardhe img {
+    filter: none;
+}
+
+.btn-bardhe:hover {
+    background-color: var(--theksi);
+    color: #1f2933;
+}
+
+.btn-vije {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.7);
+    color: #fff;
+}
+
+.btn-vije:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Menuja ---------- */
 .navmenu {
     position: sticky;
     top: 0;
     z-index: 10;
-    background-color: rgba(255, 255, 255, 0.97);
+    background-color: var(--karta);
     border-bottom: 1px solid var(--vija);
     box-shadow: 0 2px 8px rgba(15, 30, 45, 0.06);
 }
@@ -103,7 +256,7 @@ a:hover {
 
 .navmenu a {
     display: block;
-    padding: 8px 14px;
+    padding: 8px 15px;
     border-radius: 999px;
     color: var(--teksti);
     font-size: 0.95rem;
@@ -111,23 +264,22 @@ a:hover {
     transition: background-color 0.2s, color 0.2s;
 }
 
-.navmenu a:hover,
-.navmenu a:focus-visible {
-    background-color: var(--kryesore);
-    color: #fff;
+.navmenu a:hover {
+    background-color: var(--etiketa);
+    color: var(--etiketa-teksti);
     text-decoration: none;
 }
 
 .navmenu a.e-vecante {
-    background-color: var(--kryesore);
+    background-color: var(--butoni);
     color: #fff;
 }
 
 .navmenu a.e-vecante:hover {
-    background-color: var(--kryesore-erret);
+    background-color: var(--butoni-erret);
 }
 
-/* Pjesa kryesore */
+/* ---------- Pjesa kryesore ---------- */
 main {
     max-width: 1000px;
     margin: 32px auto;
@@ -136,33 +288,31 @@ main {
 
 section {
     background-color: var(--karta);
-    border-radius: 14px;
+    border-radius: 16px;
     border-top: 5px solid var(--ngjyra, var(--kryesore));
     box-shadow: var(--hije);
-    padding: 32px;
+    padding: 34px;
     margin-bottom: 28px;
     scroll-margin-top: 72px;
 }
 
-/* Ngjyrat e seksioneve (si te faqja e pare, por me te forta) */
-#home            { --ngjyra: #3fa7d6; }
-#about           { --ngjyra: #43aa8b; }
-#experience      { --ngjyra: #e26d5c; }
-#education       { --ngjyra: #e9b949; }
-#skills          { --ngjyra: #d96aa7; }
-#personal-skills { --ngjyra: #2bb3c0; }
-#additional-info { --ngjyra: #6c8ebf; }
-#contact         { --ngjyra: #f2c14e; }
-#download        { --ngjyra: #8a99a8; }
+#about          { --ngjyra: #43aa8b; }
+#experience     { --ngjyra: #e26d5c; }
+#education      { --ngjyra: #e9b949; }
+#skills         { --ngjyra: #d96aa7; }
+#certificates   { --ngjyra: #2bb3c0; }
+#contact        { --ngjyra: #3fa7d6; }
+#download       { --ngjyra: #8a99a8; }
 
 h2 {
     color: var(--kryesore);
-    font-size: 1.6rem;
-    margin-bottom: 20px;
+    font-size: 1.65rem;
+    line-height: 1.25;
+    margin-bottom: 18px;
 }
 
 h3 {
-    font-size: 1.12rem;
+    font-size: 1.1rem;
     line-height: 1.35;
     margin-bottom: 6px;
 }
@@ -177,22 +327,88 @@ ul {
 }
 
 li {
-    margin-bottom: 6px;
+    margin-bottom: 5px;
 }
 
 li::marker {
     color: var(--kryesore);
 }
 
-/* Punet dhe shkollimi */
-.job {
-    border-left: 3px solid var(--vija);
-    padding: 4px 0 4px 20px;
-    margin-bottom: 26px;
+/* Shifrat nen koke */
+.shifrat {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 0;
+    margin: 0 0 28px;
 }
 
-.job:last-child {
-    margin-bottom: 0;
+.shifrat li {
+    background-color: var(--karta);
+    border-radius: 14px;
+    box-shadow: var(--hije);
+    padding: 18px 16px;
+    text-align: center;
+    margin: 0;
+}
+
+.shifrat strong {
+    display: block;
+    font-size: 1.9rem;
+    line-height: 1.1;
+    color: var(--kryesore);
+}
+
+.shifrat span {
+    font-size: 0.88rem;
+    color: var(--teksti-dyte);
+}
+
+.hyrja {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--teksti);
+    border-left: 4px solid var(--ngjyra);
+    padding-left: 16px;
+    margin-bottom: 18px;
+}
+
+.tri-fjalet {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.tri-fjalet li {
+    background-color: var(--etiketa);
+    color: var(--etiketa-teksti);
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 6px 16px;
+    margin: 0;
+}
+
+/* Punet dhe shkollimi */
+.nentitull {
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--teksti-dyte);
+    margin: 8px 0 18px;
+}
+
+.job + .nentitull {
+    margin-top: 34px;
+}
+
+.job {
+    border-left: 3px solid var(--vija);
+    padding: 2px 0 2px 20px;
+    margin-bottom: 26px;
 }
 
 .job.aktuale {
@@ -201,10 +417,10 @@ li::marker {
 
 .data {
     display: inline-block;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    color: var(--kryesore-erret);
-    background-color: #e6f1f5;
+    color: var(--etiketa-teksti);
+    background-color: var(--etiketa);
     border-radius: 999px;
     padding: 2px 12px;
     margin-bottom: 6px;
@@ -214,17 +430,146 @@ li::marker {
     color: var(--teksti-dyte);
 }
 
-/* Kontakti */
-#contact {
+.shenim {
+    color: var(--teksti-dyte);
+    margin-bottom: 14px;
+}
+
+details.te-tjerat {
+    border: 1px solid var(--vija);
+    border-radius: 12px;
+    padding: 4px 18px;
+}
+
+details.te-tjerat summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--kryesore);
+    padding: 10px 0;
+}
+
+details.te-tjerat[open] summary {
+    margin-bottom: 14px;
+}
+
+/* Aftesite */
+.dy-kolona {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 32px;
+}
+
+.dy-kolona h3 + .etiketat,
+.dy-kolona h3 + .gjuhet {
+    margin-top: 10px;
+}
+
+.dy-kolona .etiketat + h3 {
+    margin-top: 22px;
+}
+
+.etiketat {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+}
+
+.etiketat li {
+    background-color: var(--etiketa);
+    color: var(--etiketa-teksti);
+    border-radius: 999px;
+    padding: 4px 13px;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.gjuhet {
+    list-style: none;
+    padding: 0;
+}
+
+.gjuhet li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed var(--vija);
+    padding: 6px 0;
+    margin: 0;
+}
+
+.niveli {
+    color: var(--teksti-dyte);
+    font-size: 0.92rem;
+}
+
+/* Certifikatat ne faqen kryesore */
+.cert-lista {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+    padding: 0;
+}
+
+.cert-lista li {
+    margin: 0;
+}
+
+.cert-lista a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid var(--vija);
+    border-radius: 12px;
+    padding: 14px 16px;
+    color: var(--teksti);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.cert-lista a:hover {
+    border-color: var(--kryesore);
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.cert-lista span {
+    color: var(--teksti-dyte);
+    font-size: 0.88rem;
+}
+
+.qender {
     text-align: center;
+    margin-top: 22px;
+}
+
+/* Kontakti */
+#contact,
+#download {
+    text-align: center;
+}
+
+.kontakti-butonat,
+.butonat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.te-dhena {
+    color: var(--teksti-dyte);
+    font-size: 0.92rem;
+    margin-top: 18px;
 }
 
 .social-icons {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 14px;
-    margin-top: 20px;
+    gap: 12px;
+    margin-top: 18px;
 }
 
 .social-icons a {
@@ -238,9 +583,17 @@ li::marker {
     transition: transform 0.2s, background-color 0.2s;
 }
 
+.header .social-icons a {
+    background-color: #fff;
+}
+
+.header .social-icons img {
+    filter: none;
+}
+
 .social-icons a:hover {
     transform: translateY(-3px);
-    background-color: #e6f1f5;
+    background-color: var(--etiketa);
 }
 
 .social-icons img {
@@ -248,53 +601,23 @@ li::marker {
     height: 24px;
 }
 
-/* Shkarkimi */
-#download {
-    text-align: center;
-}
-
-.butonat {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 14px;
-    margin-top: 8px;
-}
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 22px;
-    border-radius: 10px;
-    background-color: var(--kryesore);
-    color: #fff;
-    font-weight: 600;
-    transition: background-color 0.2s, transform 0.2s;
-}
-
-.btn:hover {
-    background-color: var(--kryesore-erret);
-    color: #fff;
-    text-decoration: none;
-    transform: translateY(-2px);
-}
-
-.btn img {
-    width: 22px;
-    height: 22px;
-    filter: brightness(0) invert(1);
-}
-
 /* Fundi */
 footer {
     text-align: center;
     color: var(--teksti-dyte);
     font-size: 0.9rem;
-    padding: 24px 16px 40px;
+    padding: 20px 16px 44px;
 }
 
-/* ---- Portofoli ---- */
+/* ---------- Portofoli ---------- */
+.header.e-thjeshte {
+    text-align: center;
+}
+
+.header.e-thjeshte h1 {
+    margin-top: 14px;
+}
+
 .subtitle {
     color: var(--teksti-dyte);
     margin-bottom: 24px;
@@ -310,7 +633,7 @@ footer {
     display: flex;
     flex-direction: column;
     background-color: var(--karta);
-    border-radius: 14px;
+    border-radius: 16px;
     box-shadow: var(--hije);
     overflow: hidden;
     transition: transform 0.2s, box-shadow 0.2s;
@@ -318,7 +641,7 @@ footer {
 
 .project:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(15, 30, 45, 0.12);
+    box-shadow: 0 14px 34px rgba(15, 30, 45, 0.14);
 }
 
 .project-image img {
@@ -326,7 +649,12 @@ footer {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    background-color: var(--sfondi);
+    background-color: #fff;
+}
+
+.project-image img.i-plote {
+    object-fit: contain;
+    padding: 12px;
 }
 
 .project-details {
@@ -337,7 +665,7 @@ footer {
 }
 
 .project-details h3 {
-    color: var(--kryesore-erret);
+    color: var(--kryesore);
 }
 
 .project-details p {
@@ -348,7 +676,6 @@ footer {
 
 .project-details .btn {
     align-self: flex-start;
-    margin-top: auto;
     padding: 9px 18px;
     font-size: 0.93rem;
 }
@@ -369,20 +696,13 @@ footer {
 
 .aftesite li {
     font-size: 0.8rem;
-    background-color: #e6f1f5;
-    color: var(--kryesore-erret);
+    background-color: var(--etiketa);
+    color: var(--etiketa-teksti);
     border-radius: 999px;
     padding: 2px 10px;
     margin: 0;
 }
 
-.project-image img.i-plote {
-    object-fit: contain;
-    background-color: #fff;
-    padding: 12px;
-}
-
-/* Projekti kryesor (Cyberilly) zë gjithë rreshtin */
 .project.kryesor {
     grid-column: 1 / -1;
 }
@@ -409,21 +729,62 @@ footer {
     padding: 0;
 }
 
-/* Telefoni */
-@media (max-width: 700px) {
+.thirrja {
+    margin-top: 36px;
+    text-align: center;
+}
+
+/* Faqja 404 */
+.faqe-404 {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: center;
+    padding: 24px;
+}
+
+.faqe-404 strong {
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--kryesore);
+}
+
+/* ---------- Telefoni ---------- */
+@media (max-width: 760px) {
     body {
         font-size: 16px;
     }
 
     .header {
-        padding: 32px 16px 28px;
+        padding: 36px 16px 40px;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+    }
+
+    .hero .profile-img img {
+        width: 140px;
+        height: 140px;
     }
 
     .header h1 {
-        font-size: 1.8rem;
+        font-size: 2rem;
     }
 
-    /* ne telefon menuja rreshqet anash, ne nje rresht */
+    .hero-butonat {
+        justify-content: center;
+    }
+
+    .header.e-thjeshte {
+        padding-bottom: 36px;
+    }
+
     .navmenu ul {
         flex-wrap: nowrap;
         justify-content: flex-start;
@@ -432,11 +793,69 @@ footer {
         scrollbar-width: none;
     }
 
+    .navmenu ul::-webkit-scrollbar {
+        display: none;
+    }
+
+    .shifrat {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .shifrat strong {
+        font-size: 1.5rem;
+    }
+
     section {
-        padding: 22px 18px;
+        padding: 24px 18px;
     }
 
     h2 {
-        font-size: 1.35rem;
+        font-size: 1.4rem;
+    }
+
+    .dy-kolona {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+/* ---------- Printimi: CV e paster ne leter ---------- */
+@media print {
+    :root {
+        --sfondi: #fff;
+        --karta: #fff;
+        --teksti: #000;
+        --teksti-dyte: #333;
+    }
+
+    .navmenu, .hero-butonat, .social-icons, #download, .kalo, .qender, .i-hapur, footer {
+        display: none !important;
+    }
+
+    .header {
+        background: none !important;
+        color: #000;
+        padding: 0 0 12px;
+    }
+
+    .profile-img img {
+        width: 90px !important;
+        height: 90px !important;
+        box-shadow: none;
+    }
+
+    .shifrat {
+        margin: 12px 0;
+    }
+
+    section, .shifrat li {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid-page;
+    }
+
+    a {
+        color: #000;
     }
 }

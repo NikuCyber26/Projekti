@@ -42,18 +42,26 @@
 <img src="assets/readme/portofoli.jpg" alt="Portofoli me projektet dhe çertifikatat">
 </details>
 
+<details>
+<summary><b>🌙 Shiko modalitetin e errët</b></summary>
+<br>
+<img src="assets/readme/erret.jpg" alt="Faqja në modalitetin e errët">
+</details>
+
 ---
 
 ## 📌 Çfarë gjen në faqe
 
 | Pjesa | Çfarë ka |
 |---|---|
-| 🙋 **Rreth meje** | Nga Përrenjasi, nga mikpritja te IT: historia ime me pak fjalë. |
-| 💼 **Përvoja** | Mbi 20 vjet punë, nga restorantet te teknologjia dhe Cyberilly.com. |
+| 🚀 **Lart** | Kush jam, që jam i hapur për punë, dhe 3 butona: Shkarko CV, Më kontakto, Portofoli. |
+| 🔢 **Me pak fjalë** | 23 vjet punë · 6 çertifikata · BSc në vazhdim · 3 gjuhë. |
+| 🙋 **Rreth meje** | Nga Përrenjasi, nga mikpritja te IT: historia ime. |
+| 💼 **Përvoja** | Së pari puna në teknologji; 14 punët në mikpritje hapen me një klik. |
 | 🎓 **Shkollimi** | Shkenca Kompjuterike në Universitetin Bedër dhe trajnim në Siguri Kibernetike. |
-| 🛡️ **Aftësitë** | Pentesting, siguria e rrjetit, mbështetja teknike, Office. |
-| 🏅 **Portofoli** | Cyberilly.com dhe 6 çertifikata nga Google, Coursera, Illinois Tech dhe ICT Academy. |
-| 📞 **Kontakti** | Telefon, e-mail dhe 9 rrjete sociale, me një klik. |
+| 🛡️ **Aftësitë** | Teknike, personale dhe gjuhët, si etiketa që lexohen me një shikim. |
+| 🏅 **Çertifikatat** | 6 çertifikata nga Google, Coursera, Illinois Tech dhe ICT Academy, me lidhje verifikimi. |
+| 📞 **Kontakti** | E-mail, telefon, WhatsApp dhe LinkedIn me një klik, plus 9 rrjete sociale. |
 | 📄 **CV** | Shkarkohet në shqip ose në anglisht. |
 
 ---
@@ -65,6 +73,15 @@
 - **Hapet mirë kudo.** Në telefon, menuja rrëshqet anash në një rresht.
 - **Menuja mbetet lart** ndërsa lexon, që të kalosh shpejt nga një pjesë te tjetra.
 
+## ✨ Detaje të vogla që bëjnë diferencë
+
+- 🌙 **Modalitet i errët** vetë, kur telefoni ose kompjuteri është në errësirë.
+- 🖨️ **Printohet si CV e pastër**, pa menu dhe pa butona.
+- 🔗 **Kartë e bukur kur ndahet lidhja** në WhatsApp, LinkedIn ose Facebook.
+- 🔎 **Gati për Google:** përshkrim, sitemap dhe të dhëna të strukturuara për personin.
+- ⌨️ **E përdorshme me tastierë** dhe me lexues ekrani.
+- 🧭 **Faqe 404** e thjeshtë, që të kthen te CV-ja.
+
 ---
 
 ## 🗂️ Si është ndërtuar
@@ -73,11 +90,13 @@
 Projekti
 ├── index.html          → CV-ja
 ├── portfolio.html      → projektet dhe çertifikatat
+├── 404.html            → kur faqja nuk gjendet
+├── sitemap.xml         → për Google
 └── assets
     ├── css/styles.css  → i gjithë stili, një skedar
     ├── cv/             → CV në PDF (shqip dhe anglisht)
-    ├── icons/          → ikonat e rrjeteve sociale
-    ├── img/            → fotot
+    ├── icons/          → ikonat dhe ikona e faqes
+    ├── img/            → fotot dhe karta e ndarjes
     └── readme/         → fotot e këtij README-je
 ```
 
