@@ -4,7 +4,7 @@
 
 # Kreshnik Kamolli
 
-**Shkenca Kompjuterike · Siguri Kibernetike · IT**
+**Mësues i TIK-ut · Informatikë · Siguri Kibernetike**
 
 *CV dhe portofoli im personal, në një faqe të thjeshtë dhe të shpejtë.*
 
@@ -56,9 +56,9 @@
 |---|---|
 | 🚀 **Lart** | Kush jam, që jam i hapur për punë, dhe 3 butona: Shkarko CV, Më kontakto, Portofoli. |
 | 🔢 **Me pak fjalë** | 23 vjet punë · 6 çertifikata · BSc në vazhdim · 3 gjuhë. |
-| 🙋 **Rreth meje** | Nga Përrenjasi, nga mikpritja te IT: historia ime. |
-| 💼 **Përvoja** | Së pari puna në teknologji; 14 punët në mikpritje hapen me një klik. |
-| 🎓 **Shkollimi** | Shkenca Kompjuterike në Universitetin Bedër dhe trajnim në Siguri Kibernetike. |
+| 🙋 **Rreth meje** | Historia ime në katër fjali: nga Përrenjasi dhe mikpritja te klasa e informatikës. |
+| 💼 **Përvoja** | Së pari mësimdhënia e TIK-ut dhe puna në teknologji; 14 punët në mikpritje hapen me një klik. |
+| 🎓 **Shkollimi** | Diplomë në Informatikë nga Fakulteti i Shkencave të Natyrës dhe trajnim në Siguri Kibernetike. |
 | 🛡️ **Aftësitë** | Teknike, personale dhe gjuhët, si etiketa që lexohen me një shikim. |
 | 🏅 **Çertifikatat** | 6 çertifikata nga Google, Coursera, Illinois Tech dhe ICT Academy, me lidhje verifikimi. |
 | 📞 **Kontakti** | E-mail, telefon, WhatsApp dhe LinkedIn me një klik, plus 9 rrjete sociale. |
