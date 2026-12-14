@@ -1,52 +1,175 @@
-// Pak JavaScript për faqen. Faqja punon edhe pa të; ky skedar vetëm e bën më të këndshme.
+/* =========================================================
+   faqja.js: pjesa interaktive e faqes
+   Faqja lexohet e plotë edhe pa këtë skedar.
+   Çdo pjesë është e ndarë dhe e shpjeguar, që ta kuptojë
+   kushdo që e lexon për të mësuar.
+   ========================================================= */
 (function () {
     'use strict';
 
-    // 1. Pjesët shfaqen butë kur i afrohesh me lëvizje (vetëm nëse pajisja nuk kërkon më pak lëvizje).
-    var paLevizje = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!paLevizje && 'IntersectionObserver' in window) {
-        var pjeset = document.querySelectorAll('main section, .shifrat li, .project');
-        var vrojtuesi = new IntersectionObserver(function (hyrjet) {
-            hyrjet.forEach(function (h) {
-                if (h.isIntersecting) {
-                    h.target.classList.add('duket');
-                    vrojtuesi.unobserve(h.target);
-                }
-            });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        pjeset.forEach(function (p) {
-            p.classList.add('zbulohet');
-            vrojtuesi.observe(p);
+    var rrenja = document.documentElement;
+    var paLevizje = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var kaVezhgues = 'IntersectionObserver' in window;
+
+    /* ---------- 1. Tema e çelët / e errët ----------
+       Zgjedhja ruhet në shfletues (localStorage). */
+    var butoniTemes = document.getElementById('ndryshoTemen');
+    if (butoniTemes) {
+        butoniTemes.addEventListener('click', function () {
+            var eRe = rrenja.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+            rrenja.setAttribute('data-bs-theme', eRe);
+            localStorage.setItem('tema', eRe);
         });
     }
 
-    // 2. Fotot e portofolit zmadhohen me një klik.
-    var fotot = document.querySelectorAll('.project-image img');
-    if (!fotot.length || typeof HTMLDialogElement !== 'function') return;
+    /* ---------- 2. Menuja merr hije kur bën scroll; butoni "lart" shfaqet ---------- */
+    var menuja = document.getElementById('menuja');
+    var lart = document.getElementById('lart');
+    function kurLeviz() {
+        var y = window.scrollY;
+        if (menuja) menuja.classList.toggle('e-levizur', y > 10);
+        if (lart) lart.classList.toggle('duket', y > 600);
+    }
+    window.addEventListener('scroll', kurLeviz, { passive: true });
+    kurLeviz();
 
-    var dritarja = document.createElement('dialog');
-    dritarja.className = 'zmadhimi';
-    dritarja.innerHTML = '<button type="button" class="mbyll" aria-label="Mbyll">×</button><img alt="">';
-    document.body.appendChild(dritarja);
-    var fotoMadhe = dritarja.querySelector('img');
+    /* ---------- 3. Në telefon, menuja mbyllet pasi zgjedh një lidhje ---------- */
+    var lidhjet = document.getElementById('lidhjet');
+    if (lidhjet && window.bootstrap) {
+        lidhjet.querySelectorAll('.nav-link').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (lidhjet.classList.contains('show')) {
+                    bootstrap.Collapse.getOrCreateInstance(lidhjet).hide();
+                }
+            });
+        });
+    }
 
-    fotot.forEach(function (foto) {
-        foto.classList.add('zmadhohet');
-        foto.setAttribute('tabindex', '0');
-        foto.setAttribute('role', 'button');
-        foto.setAttribute('title', 'Kliko për ta parë më të madhe');
-        function hap() {
-            fotoMadhe.src = foto.currentSrc || foto.src;
-            fotoMadhe.alt = foto.alt;
-            dritarja.showModal();
+    /* ---------- 4. Pjesët shfaqen butë kur u afrohesh ---------- */
+    if (!paLevizje && kaVezhgues) {
+        var vezhguesi = new IntersectionObserver(function (hyrjet) {
+            hyrjet.forEach(function (h) {
+                if (!h.isIntersecting) return;
+                h.target.classList.add('duket');
+                vezhguesi.unobserve(h.target);
+            });
+        }, { rootMargin: '0px 0px -10% 0px' });
+
+        document.querySelectorAll('.seksion .titulli, .seksion .karte, .shifra, .pike').forEach(function (el) {
+            el.classList.add('zbulohet');
+            vezhguesi.observe(el);
+        });
+    }
+
+    /* ---------- 5. Shifrat numërohen nga 0 kur shfaqen ---------- */
+    function numero(el) {
+        var deri = parseInt(el.getAttribute('data-numri'), 10);
+        var pas = el.getAttribute('data-pas') || '';
+        var kohezgjatja = 1200;
+        var fillimi = null;
+        function hap(koha) {
+            if (fillimi === null) fillimi = koha;
+            var p = Math.min((koha - fillimi) / kohezgjatja, 1);
+            var lehtesuar = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(deri * lehtesuar) + pas;
+            if (p < 1) requestAnimationFrame(hap);
         }
-        foto.addEventListener('click', hap);
-        foto.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hap(); }
+        requestAnimationFrame(hap);
+    }
+
+    if (!paLevizje && kaVezhgues) {
+        var vShifrat = new IntersectionObserver(function (hyrjet) {
+            hyrjet.forEach(function (h) {
+                if (!h.isIntersecting) return;
+                numero(h.target);
+                vShifrat.unobserve(h.target);
+            });
+        }, { threshold: .6 });
+        document.querySelectorAll('[data-numri]').forEach(function (el) { vShifrat.observe(el); });
+    }
+
+    /* ---------- 6. Shiritat e gjuhëve mbushen kur shfaqen ---------- */
+    if (!paLevizje && kaVezhgues) {
+        var shiritat = document.querySelectorAll('.progress-bar');
+        shiritat.forEach(function (s) {
+            s.dataset.gjeresia = s.style.width;
+            s.style.width = '0%';
+        });
+        var vShiritat = new IntersectionObserver(function (hyrjet) {
+            hyrjet.forEach(function (h) {
+                if (!h.isIntersecting) return;
+                h.target.style.width = h.target.dataset.gjeresia;
+                vShiritat.unobserve(h.target);
+            });
+        }, { threshold: .5 });
+        shiritat.forEach(function (s) { vShiritat.observe(s); });
+    }
+
+    /* ---------- 7. Filtri i çertifikatave ---------- */
+    var butonatFiltrit = document.querySelectorAll('[data-filtri]');
+    var certifikatat = document.querySelectorAll('.cert');
+    butonatFiltrit.forEach(function (b) {
+        b.addEventListener('click', function () {
+            var zgjedhja = b.getAttribute('data-filtri');
+            butonatFiltrit.forEach(function (x) {
+                var aktiv = x === b;
+                x.classList.toggle('active', aktiv);
+                x.setAttribute('aria-pressed', aktiv ? 'true' : 'false');
+            });
+            certifikatat.forEach(function (c) {
+                var shfaq = zgjedhja === 'te-gjitha' || c.getAttribute('data-kategoria') === zgjedhja;
+                c.classList.toggle('fshehur', !shfaq);
+                if (shfaq) {
+                    c.classList.remove('hyn');
+                    void c.offsetWidth; // rinis animacionin
+                    c.classList.add('hyn');
+                    var karta = c.querySelector('.zbulohet');
+                    if (karta) karta.classList.add('duket');
+                }
+            });
         });
     });
 
-    dritarja.addEventListener('click', function (e) {
-        if (e.target !== fotoMadhe) dritarja.close();
+    /* ---------- 8. Zmadhimi i fotove (Bootstrap Modal) ---------- */
+    var dritarja = document.getElementById('dritarjaFoto');
+    var fotoMadhe = document.getElementById('fotoMadhe');
+    if (dritarja && fotoMadhe && window.bootstrap) {
+        var modali = bootstrap.Modal.getOrCreateInstance(dritarja);
+        document.querySelectorAll('[data-foto]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var img = b.querySelector('img');
+                fotoMadhe.src = b.getAttribute('data-foto');
+                fotoMadhe.alt = img ? img.alt : '';
+                modali.show();
+            });
+        });
+        dritarja.addEventListener('hidden.bs.modal', function () {
+            fotoMadhe.removeAttribute('src');
+        });
+    }
+
+    /* ---------- 9. Kopjimi i e-mailit ---------- */
+    var njoftimi = document.getElementById('njoftimi');
+    function tregoNjoftimin() {
+        if (njoftimi && window.bootstrap) bootstrap.Toast.getOrCreateInstance(njoftimi, { delay: 2200 }).show();
+    }
+    document.querySelectorAll('[data-kopjo]').forEach(function (b) {
+        b.addEventListener('click', function () {
+            var teksti = b.getAttribute('data-kopjo');
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(teksti).then(tregoNjoftimin);
+            } else {
+                var fusha = document.createElement('textarea');
+                fusha.value = teksti;
+                document.body.appendChild(fusha);
+                fusha.select();
+                try { document.execCommand('copy'); tregoNjoftimin(); } catch (e) { /* shfletues i vjetër */ }
+                fusha.remove();
+            }
+        });
     });
+
+    /* ---------- 10. Viti në fund të faqes përditësohet vetë ---------- */
+    var viti = document.getElementById('viti');
+    if (viti) viti.textContent = new Date().getFullYear();
 })();

@@ -6,17 +6,18 @@
 
 **Mësues i TIK-ut · Informatikë · Siguri Kibernetike**
 
-*CV dhe portofoli im personal, në një faqe të thjeshtë dhe të shpejtë.*
+*CV dhe portofoli im personal: një faqe moderne me Bootstrap 5, tema e errët dhe kod të shpjeguar, që mund ta përdorë si model kushdo që mëson.*
 
 [![Faqja live](https://img.shields.io/badge/👉_Hape_faqen-nikucyber26.github.io%2FProjekti-056987?style=for-the-badge)](https://nikucyber26.github.io/Projekti/)
 
 [![Shkarko CV](https://img.shields.io/badge/📄_CV_në_Shqip-PDF-0b7a75?style=flat-square)](https://nikucyber26.github.io/Projekti/assets/cv/Kreshnik_Kamolli_CV_%F0%9F%87%A6%F0%9F%87%B1.pdf)
 [![Download CV](https://img.shields.io/badge/📄_CV_in_English-PDF-0b7a75?style=flat-square)](https://nikucyber26.github.io/Projekti/assets/cv/Kreshnik_Kamolli_CV_%F0%9F%87%AC%F0%9F%87%A7.pdf)
-[![Portofoli](https://img.shields.io/badge/🏅_Portofoli-7_projekte_%26_çertifikata-e26d5c?style=flat-square)](https://nikucyber26.github.io/Projekti/portfolio.html)
+[![Projektet](https://img.shields.io/badge/🏅_Projektet-2_projekte_%26_6_çertifikata-e26d5c?style=flat-square)](https://nikucyber26.github.io/Projekti/#projects)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-i_vogël-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?style=flat-square&logo=github&logoColor=white)
 
 </div>
@@ -37,9 +38,9 @@
 </table>
 
 <details>
-<summary><b>🏅 Shiko edhe portofolin</b></summary>
+<summary><b>🧩 Shiko pjesën e projekteve</b></summary>
 <br>
-<img src="assets/readme/portofoli.jpg" alt="Portofoli me projektet dhe çertifikatat">
+<img src="assets/readme/portofoli.jpg" alt="Projektet: Laboratori TIK dhe Cyberilly.com">
 </details>
 
 <details>
@@ -52,60 +53,75 @@
 
 ## 📌 Çfarë gjen në faqe
 
+Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
+
 | Pjesa | Çfarë ka |
 |---|---|
-| 🚀 **Lart** | Kush jam, që jam i hapur për punë, dhe 3 butona: Shkarko CV, Më kontakto, Portofoli. |
-| 🔢 **Me pak fjalë** | 23 vjet punë · 6 çertifikata · BSc në vazhdim · 3 gjuhë. |
-| 🙋 **Rreth meje** | Historia ime në katër fjali: nga Përrenjasi dhe mikpritja te klasa e informatikës. |
-| 💼 **Përvoja** | Së pari mësimdhënia e TIK-ut dhe puna në teknologji; 14 punët në mikpritje hapen me një klik. |
-| 🎓 **Shkollimi** | Diplomë në Informatikë nga Fakulteti i Shkencave të Natyrës dhe trajnim në Siguri Kibernetike. |
-| 🛡️ **Aftësitë** | Teknike, personale dhe gjuhët, si etiketa që lexohen me një shikim. |
-| 🏅 **Çertifikatat** | 6 çertifikata nga Google, Coursera, Illinois Tech dhe ICT Academy, me lidhje verifikimi. |
-| 📞 **Kontakti** | E-mail, telefon, WhatsApp dhe LinkedIn me një klik, plus 9 rrjete sociale. |
-| 📄 **CV** | Shkarkohet në shqip ose në anglisht. |
+| 🚀 **Lart** | Kush jam, që jam i hapur për punë, CV për shkarkim (shqip ose anglisht), kontakti dhe rrjetet sociale. |
+| 🔢 **Me pak fjalë** | 22 laptopë në laborator · 6 çertifikata · 20+ vjet punë me njerëzit · 3 gjuhë. |
+| 🙋 **Rreth meje** | Historia ime shkurt, nga Përrenjasi dhe mikpritja te klasa e informatikës, plus një kartë me të dhënat kryesore. |
+| 💼 **Përvoja** | Vija e kohës në arsim dhe teknologji; 14 punët në mikpritje hapen me një klik. |
+| 🧩 **Projektet** | Laboratori TIK, me foton e laboratorit, dhe Cyberilly.com. |
+| 🏅 **Çertifikatat** | 6 çertifikata me filtër (Siguri, Rrjete, Sisteme) dhe lidhje verifikimi. |
+| 🛡️ **Aftësitë** | Të ndara në 4 grupe, plus nivelet e gjuhëve. |
+| 🎓 **Shkollimi** | Diploma në Informatikë (FSHN), trajnimi në Siguri Kibernetike dhe shkolla e mesme. |
+| 📞 **Kontakti** | E-mail (me buton "Kopjo"), telefon, WhatsApp dhe LinkedIn. |
 
 ---
 
-## ⚡ Pse është e shpejtë
+## 🧰 Me çfarë është ndërtuar
 
-- **HTML dhe CSS, me pak JavaScript.** Faqja lexohet e plotë edhe pa JavaScript; ai vetëm i zmadhon fotot me një klik dhe i shfaq pjesët butë kur bën scroll.
-- **Foto të lehta.** Fotoja e profilit u zvogëlua nga 4.5 MB në 68 KB.
-- **Hapet mirë kudo.** Në telefon, menuja rrëshqet anash në një rresht.
-- **Menuja mbetet lart** ndërsa lexon, që të kalosh shpejt nga një pjesë te tjetra.
+| Mjeti | Për çfarë përdoret |
+|---|---|
+| **HTML5** | Struktura e faqes, me etiketa kuptimplota (`header`, `nav`, `main`, `section`, `article`, `footer`). |
+| **Bootstrap 5.3** | Rrjeti i kolonave, menuja për telefon, dritarja e fotove (Modal), lista që hapet (Accordion), njoftimi (Toast). |
+| **Bootstrap Icons** | Të gjitha ikonat. |
+| **CSS** (`assets/css/styles.css`) | Ngjyrat, tema e errët dhe pjesët e veçanta. Të gjitha ngjyrat janë në krye të skedarit. |
+| **JavaScript** (`assets/js/faqja.js`) | 10 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi. |
+| **GitHub Pages** | Hostimi, falas. |
 
-## ✨ Detaje të vogla që bëjnë diferencë
+Bootstrap merret nga CDN-ja jsDelivr me kontroll integriteti (`integrity`), që shfletuesi ta refuzojë nëse dikush e ndryshon skedarin.
 
-- 🌙 **Modalitet i errët** vetë, kur telefoni ose kompjuteri është në errësirë.
+## ✨ Detaje që e bëjnë profesionale
+
+- 🌙 **Tema e errët** me buton, dhe e zgjedh vetë sipas pajisjes herën e parë.
+- 📱 **E ndërtuar për telefon së pari**, pa asgjë që del jashtë ekranit.
+- ♿ **E përdorshme me tastierë dhe lexues ekrani:** lidhje "Kalo te përmbajtja", përshkrime për çdo foto dhe buton.
+- 🧘 **Respekton "më pak lëvizje"**: kush e ka zgjedhur këtë në pajisje nuk sheh animacione.
 - 🖨️ **Printohet si CV e pastër**, pa menu dhe pa butona.
 - 🔗 **Kartë e bukur kur ndahet lidhja** në WhatsApp, LinkedIn ose Facebook.
-- 🔎 **Gati për Google:** përshkrim, sitemap dhe të dhëna të strukturuara për personin.
-- ⌨️ **E përdorshme me tastierë** dhe me lexues ekrani.
-- 🧭 **Faqe 404** e thjeshtë, që të kthen te CV-ja.
+- 🔎 **Gati për Google:** përshkrim, sitemap dhe të dhëna të strukturuara (schema.org) për personin.
+- 🧭 **Faqe 404** që të kthen te faqja kryesore.
 
 ---
 
-## 🗂️ Si është ndërtuar
+## 🗂️ Si janë rregulluar skedarët
 
 ```
 Projekti
-├── index.html          → CV-ja
-├── portfolio.html      → projektet dhe çertifikatat
+├── index.html          → e gjithë faqja
+├── portfolio.html      → çon te pjesa "Projektet" (për lidhjet e vjetra)
 ├── 404.html            → kur faqja nuk gjendet
 ├── sitemap.xml         → për Google
 └── assets
-    ├── css/styles.css  → i gjithë stili, një skedar
+    ├── css/styles.css  → ngjyrat dhe stili
+    ├── js/faqja.js     → pjesa interaktive
     ├── cv/             → CV në PDF (shqip dhe anglisht); burimi/ ka versionin që ndryshohet
-    ├── icons/          → ikonat dhe ikona e faqes
+    ├── icons/          → ikona e faqes dhe disa logo
     ├── img/            → fotot dhe karta e ndarjes
-    ├── js/             → faqja.js (zmadhimi i fotove, lëvizja e butë)
     └── readme/         → fotot e këtij README-je
 ```
 
-## 🚀 Si ta hapësh në kompjuterin tënd
+## 🎓 Për studentët: si ta përdorësh si model
 
-1. Shtyp **Code → Download ZIP** lart në këtë faqe.
-2. Hape ZIP-in.
-3. Kliko dy herë `index.html`. Kaq.
+1. Shtyp **Code → Download ZIP** lart në këtë faqe dhe hape ZIP-in.
+2. Kliko dy herë `index.html`. Faqja hapet në shfletues.
+3. Hape `index.html` në një redaktues (p.sh. Visual Studio Code) dhe ndrysho tekstet me të tuat. Çdo pjesë ka një koment në krye, si `<!-- ===== PËRVOJA ===== -->`.
+4. Për ngjyrat, ndrysho vetëm vlerat në krye të `assets/css/styles.css` (`--kk-kryesor`, `--kk-theks`).
+5. Për ta publikuar falas: krijo një repo në GitHub, ngarko skedarët dhe aktivizo **Settings → Pages**.
+
+Mos harro të vendosësh fotot, CV-në dhe të dhënat e tua. Ato të miat janë personale.
+
 
 ---
 
@@ -117,6 +133,6 @@ Projekti
 [![E-mail](https://img.shields.io/badge/E--mail-056987?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:kreshnik.kamolli@proton.me)
 [![Cyberilly](https://img.shields.io/badge/Cyberilly.com-e63946?style=for-the-badge&logo=shield&logoColor=white)](https://www.cyberilly.com)
 
-<sub>Kodi i faqes (HTML dhe CSS) mund të përdoret lirisht si shembull. Fotot, CV-ja dhe tekstet janë personale.</sub>
+<sub>Kodi i faqes (HTML, CSS dhe JavaScript) mund të përdoret lirisht si shembull. Fotot, CV-ja dhe tekstet janë personale.</sub>
 
 </div>
