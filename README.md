@@ -49,6 +49,12 @@
 <img src="assets/readme/erret.jpg" alt="Faqja në modalitetin e errët">
 </details>
 
+<details>
+<summary><b>🔌 Shiko qarkun elektronik te seksionet gri</b></summary>
+<br>
+<img src="assets/readme/teknologjia.jpg" alt="Seksioni Përvoja me qarkun elektronik në cep dhe titullin me shkrim kodi">
+</details>
+
 ---
 
 ## 📌 Çfarë gjen në faqe
@@ -57,7 +63,7 @@ Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
 
 | Pjesa | Çfarë ka |
 |---|---|
-| 🚀 **Lart** | Kush jam, që jam i hapur për punë, CV për shkarkim (shqip ose anglisht), kontakti dhe rrjetet sociale. |
+| 🚀 **Lart** | Kush jam, që jam i hapur për punë, CV për shkarkim (shqip ose anglisht), kontakti dhe rrjetet sociale. Në sfond lëviz një rrjet, dhe roli shkruhet vetë si në terminal. |
 | 🔢 **Me pak fjalë** | 22 laptopë në laborator · 6 çertifikata · 20+ vjet punë me njerëzit · 3 gjuhë. |
 | 🙋 **Rreth meje** | Historia ime shkurt, nga Përrenjasi dhe mikpritja te klasa e informatikës, plus një kartë me të dhënat kryesore. |
 | 💼 **Përvoja** | Vija e kohës në arsim dhe teknologji; 14 punët në mikpritje hapen me një klik. |
@@ -77,11 +83,28 @@ Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
 | **Bootstrap 5.3** | Rrjeti i kolonave, menuja për telefon, dritarja e fotove (Modal), lista që hapet (Accordion), njoftimi (Toast). |
 | **Bootstrap Icons** | Të gjitha ikonat. |
 | **CSS** (`assets/css/styles.css`) | Ngjyrat, tema e errët dhe pjesët e veçanta. Të gjitha ngjyrat janë në krye të skedarit. |
-| **JavaScript** (`assets/js/faqja.js`) | 11 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi, forma e kontaktit. |
+| **JavaScript** (`assets/js/faqja.js`) | 13 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi, forma e kontaktit, shkrimi i rolit dhe rrjeti i lëvizshëm. |
+| **Canvas** | Vizatimi i rrjetit të lëvizshëm në krye, pa asnjë librari shtesë. |
+| **SVG** (`assets/img/qarku.svg`) | Qarku elektronik në seksionet gri. Ngjyra i jepet nga CSS, ndaj ndryshon vetë me temën e errët. |
 | **Web3Forms** | E përcjell mesazhin e formës te e-maili, pa server. Nëse shërbimi nuk përgjigjet, mesazhi hapet gati në e-mailin e vizitorit. |
 | **GitHub Pages** | Hostimi, falas. |
 
 Bootstrap merret nga CDN-ja jsDelivr me kontroll integriteti (`integrity`), që shfletuesi ta refuzojë nëse dikush e ndryshon skedarin.
+
+## 🌐 Elementet grafike të teknologjisë
+
+Pak elemente të qeta, që e tregojnë temën pa e rënduar faqen:
+
+| Elementi | Ku duket | Si është bërë |
+|---|---|---|
+| 🕸️ **Rrjeti i lëvizshëm** | Në sfond, lart | Pika që lëvizin ngadalë dhe lidhen me vija kur afrohen, si nyjet e një rrjeti kompjuterash. Vizatohet me `<canvas>` dhe ndalet kur nuk duket, që të mos harxhojë bateri. |
+| ⌨️ **Shkrim terminali** | Rreshti i rolit, lart | Shkrimi i kodit, një `>` e gjelbër përpara dhe një kursor që pulson. Teksti shkruhet vetë shkronjë pas shkronje kur hapet faqja. Lexuesit e ekranit e lexojnë të plotë. |
+| 🎯 **Kënde skaneri** | Rreth fotos | Katër kënde të holla, si në ekranin e një skaneri, dhe një vijë drite që kalon butë mbi foto. Janë bërë vetëm me CSS. |
+| `//` **Titujt me shkrim kodi** | Mbi çdo seksion | Titujt e vegjël janë me shkrim kodi dhe kanë `//` përpara, si një koment në kod. |
+| 🔌 **Qarku elektronik** | Cepat e seksioneve gri | Një çip me vija qarku, shumë i zbehtë. Është një SVG e përdorur si maskë, ndaj merr ngjyrën e temës. |
+| 💡 **Vija e dritës** | Sipër shifrave dhe në fund | Vijë e hollë drite sipër kartave me shifra, dhe në fund të faqes një sinjal që kalon herë pas here. |
+
+Kush ka zgjedhur "më pak lëvizje" në pajisje i sheh të palëvizura: rrjeti vizatohet një herë dhe roli del i plotë menjëherë.
 
 ## ✨ Detaje që e bëjnë profesionale
 
@@ -109,7 +132,7 @@ Projekti
     ├── js/faqja.js     → pjesa interaktive
     ├── cv/             → CV në PDF (shqip dhe anglisht); burimi/ ka versionin që ndryshohet
     ├── icons/          → ikona e faqes dhe disa logo
-    ├── img/            → fotot dhe karta e ndarjes
+    ├── img/            → fotot, karta e ndarjes dhe qarku elektronik (qarku.svg)
     └── readme/         → fotot e këtij README-je
 ```
 
