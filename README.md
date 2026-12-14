@@ -61,11 +61,11 @@ Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
 | 🔢 **Me pak fjalë** | 22 laptopë në laborator · 6 çertifikata · 20+ vjet punë me njerëzit · 3 gjuhë. |
 | 🙋 **Rreth meje** | Historia ime shkurt, nga Përrenjasi dhe mikpritja te klasa e informatikës, plus një kartë me të dhënat kryesore. |
 | 💼 **Përvoja** | Vija e kohës në arsim dhe teknologji; 14 punët në mikpritje hapen me një klik. |
-| 🧩 **Projektet** | Laboratori TIK, me foton e laboratorit, dhe Cyberilly.com. |
+| 🧩 **Projektet** | Laboratori TIK, me foton e laboratorit dhe çfarë bëhet aty me një klik, dhe Cyberilly.com. |
 | 🏅 **Çertifikatat** | 6 çertifikata me filtër (Siguri, Rrjete, Sisteme) dhe lidhje verifikimi. |
 | 🛡️ **Aftësitë** | Të ndara në 4 grupe, plus nivelet e gjuhëve. |
 | 🎓 **Shkollimi** | Diploma në Informatikë (FSHN), trajnimi në Siguri Kibernetike dhe shkolla e mesme. |
-| 📞 **Kontakti** | E-mail (me buton "Kopjo"), telefon, WhatsApp dhe LinkedIn. |
+| 📞 **Kontakti** | Formë që e sjell mesazhin direkt në e-mail, butoni WhatsApp, telefoni dhe LinkedIn. |
 
 ---
 
@@ -77,7 +77,8 @@ Gjithçka është në një faqe të vetme, me menu që të çon te çdo pjesë.
 | **Bootstrap 5.3** | Rrjeti i kolonave, menuja për telefon, dritarja e fotove (Modal), lista që hapet (Accordion), njoftimi (Toast). |
 | **Bootstrap Icons** | Të gjitha ikonat. |
 | **CSS** (`assets/css/styles.css`) | Ngjyrat, tema e errët dhe pjesët e veçanta. Të gjitha ngjyrat janë në krye të skedarit. |
-| **JavaScript** (`assets/js/faqja.js`) | 10 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi. |
+| **JavaScript** (`assets/js/faqja.js`) | 11 pjesë të vogla, secila e shpjeguar: tema, menuja, shfaqja e butë, numërimi i shifrave, filtri, zmadhimi, kopjimi, forma e kontaktit. |
+| **FormSubmit** | E përcjell mesazhin e formës te e-maili, pa server dhe pa llogari. |
 | **GitHub Pages** | Hostimi, falas. |
 
 Bootstrap merret nga CDN-ja jsDelivr me kontroll integriteti (`integrity`), që shfletuesi ta refuzojë nëse dikush e ndryshon skedarin.
@@ -127,7 +128,7 @@ Mos harro të vendosësh fotot, CV-në dhe të dhënat e tua. Ato të miat janë
 
 <div align="center">
 
-### 🤝 Të flasim?
+### ✉️ Më shkruani
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kreshnik-kamolli-394650b0/)
 [![E-mail](https://img.shields.io/badge/E--mail-056987?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:kreshnik.kamolli@proton.me)

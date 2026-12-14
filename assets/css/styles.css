@@ -1046,3 +1046,309 @@ a.kontakt-karte:hover {
     .zbulohet { opacity: 1 !important; transform: none !important; }
     .collapse:not(.show) { display: block !important; }
 }
+
+/* ---------- 16. Laboratori TIK: shifrat dhe grupet e shtesave ---------- */
+.lab-shifrat li {
+    text-align: center;
+}
+
+.lab-shifrat li > * {
+    display: block;
+}
+
+.lab-shifrat strong {
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--kk-kryesor);
+}
+
+.lab-shifrat span {
+    font-size: .85rem;
+    color: var(--kk-zbehur);
+}
+
+.grup-lab {
+    height: 100%;
+    padding: 1.1rem 1.2rem;
+    border-radius: .9rem;
+    background: var(--kk-sfond-gri);
+    border: 1px solid var(--kk-vija);
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.grup-lab:hover {
+    border-color: rgba(var(--kk-kryesor-rgb), .45);
+    transform: translateY(-3px);
+}
+
+.grup-lab h5 {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: .7rem;
+}
+
+.grup-lab h5 i {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: .6rem;
+    background: rgba(var(--kk-kryesor-rgb), .12);
+    color: var(--kk-kryesor);
+    font-size: 1rem;
+}
+
+.grup-lab ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.grup-lab li {
+    position: relative;
+    padding-left: 1.4rem;
+    font-size: .92rem;
+}
+
+.grup-lab li + li {
+    margin-top: .4rem;
+}
+
+.grup-lab li::before {
+    content: "\F272"; /* bi-check2 */
+    font-family: "bootstrap-icons";
+    position: absolute;
+    left: 0;
+    top: .05rem;
+    color: var(--kk-theks);
+    font-weight: 700;
+}
+
+/* ---------- 17. Kontakti: lista, WhatsApp dhe forma ---------- */
+.kontakt-hyrja {
+    font-size: 1.08rem;
+    color: rgba(255, 255, 255, .8);
+}
+
+.btn-whatsapp {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #1faa55;
+    --bs-btn-border-color: #1faa55;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #178c45;
+    --bs-btn-hover-border-color: #178c45;
+    --bs-btn-active-bg: #178c45;
+    --bs-btn-active-color: #fff;
+    box-shadow: 0 10px 26px rgba(31, 170, 85, .35);
+}
+
+.kontakt-lista li {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    padding: .85rem 1rem;
+    border-radius: .9rem;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+.kontakt-lista li + li {
+    margin-top: .6rem;
+}
+
+.kontakt-lista li > i {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: .7rem;
+    background: rgba(159, 230, 216, .14);
+    color: #9fe6d8;
+    font-size: 1.1rem;
+}
+
+.kontakt-lista span {
+    display: block;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .6);
+}
+
+.kontakt-lista a,
+.kontakt-lista strong {
+    color: #fff;
+    font-weight: 600;
+    font-size: .95rem;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.kontakt-lista li > div {
+    min-width: 0;
+}
+
+.kontakt-lista a:hover {
+    text-decoration: underline;
+}
+
+.forma-karte {
+    position: relative;
+    padding: clamp(1.4rem, 3vw, 2.4rem);
+    border-radius: 1.4rem;
+    background: var(--kk-karte);
+    color: var(--kk-teksti);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, .35);
+}
+
+.forma-karte::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 5px;
+    border-radius: 1.4rem 1.4rem 0 0;
+    background: linear-gradient(90deg, #056987, #22c3a6, #3fb6d8);
+}
+
+.forma-koka {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    margin-bottom: 1.4rem;
+}
+
+.tema-zgjedhje {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.btn-tema {
+    --bs-btn-color: var(--kk-teksti);
+    --bs-btn-bg: var(--kk-sfond-gri);
+    --bs-btn-border-color: var(--kk-vija);
+    --bs-btn-hover-color: var(--kk-kryesor);
+    --bs-btn-hover-bg: var(--kk-sfond-gri);
+    --bs-btn-hover-border-color: var(--kk-kryesor);
+    --bs-btn-font-weight: 500;
+    --bs-btn-font-size: .88rem;
+    --bs-btn-padding-y: .4rem;
+    --bs-btn-padding-x: .9rem;
+}
+
+.btn-check:checked + .btn-tema {
+    color: #fff;
+    background: #056987;
+    border-color: #056987;
+}
+
+[data-bs-theme="dark"] .btn-check:checked + .btn-tema {
+    color: #04212c;
+    background: #3fb6d8;
+    border-color: #3fb6d8;
+}
+
+.forma-karte .form-control {
+    border-radius: .8rem;
+    background-color: var(--kk-sfond-gri);
+    border-color: var(--kk-vija);
+}
+
+.forma-karte .form-control:focus {
+    background-color: var(--kk-karte);
+    border-color: var(--kk-kryesor);
+    box-shadow: 0 0 0 .22rem rgba(var(--kk-kryesor-rgb), .18);
+}
+
+.forma-karte .form-floating > label {
+    color: var(--kk-zbehur);
+}
+
+.forma-sukses {
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+.forma-sukses:focus {
+    outline: none;
+}
+
+.sukses-ikona {
+    display: inline-grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1faa55, #22c3a6);
+    color: #fff;
+    font-size: 2.6rem;
+    box-shadow: 0 14px 34px rgba(31, 170, 85, .35);
+    animation: shfaqu .5s cubic-bezier(.2, 1.4, .4, 1);
+}
+
+@keyframes shfaqu {
+    from { transform: scale(.4); opacity: 0; }
+    to { transform: none; opacity: 1; }
+}
+
+.btn-vije-erret {
+    --bs-btn-color: var(--kk-kryesor);
+    --bs-btn-border-color: var(--kk-kryesor);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #056987;
+    --bs-btn-hover-border-color: #056987;
+}
+
+/* Butoni WhatsApp në cep */
+.wa-lundrues {
+    position: fixed;
+    right: 1.2rem;
+    bottom: 1.2rem;
+    z-index: 1031;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #1faa55;
+    color: #fff;
+    font-size: 1.6rem;
+    text-decoration: none;
+    box-shadow: 0 12px 28px rgba(31, 170, 85, .45);
+    transition: transform .2s ease, background-color .2s ease;
+}
+
+.wa-lundrues:hover {
+    background: #178c45;
+    color: #fff;
+    transform: scale(1.07);
+}
+
+.wa-lundrues::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid #1faa55;
+    animation: vale 2.4s ease-out infinite;
+}
+
+@keyframes vale {
+    from { transform: scale(1); opacity: .7; }
+    to { transform: scale(1.6); opacity: 0; }
+}
+
+/* Butoni "lart" qëndron mbi WhatsApp-in */
+.lart {
+    bottom: 5.2rem;
+    right: 1.55rem;
+}
+
+@media print {
+    .wa-lundrues, .forma-karte { display: none !important; }
+}

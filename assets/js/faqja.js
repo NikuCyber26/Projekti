@@ -169,7 +169,75 @@
         });
     });
 
-    /* ---------- 10. Viti në fund të faqes përditësohet vetë ---------- */
+    /* ---------- 10. Forma e kontaktit ----------
+       Mesazhi dërgohet pa u larguar nga faqja (fetch), te shërbimi FormSubmit,
+       që e përcjell te e-maili. Pa JavaScript, forma dërgohet në mënyrën e zakonshme. */
+    var forma = document.getElementById('formaKontaktit');
+    if (forma && window.fetch) {
+        var sukses = document.getElementById('sukses');
+        var gabimi = document.getElementById('gabimi');
+        var butoni = document.getElementById('dergoButoni');
+        var mesazhi = document.getElementById('mesazhi');
+        var numruesi = document.getElementById('numruesi');
+
+        // Numëruesi i shkronjave poshtë mesazhit
+        mesazhi.addEventListener('input', function () {
+            numruesi.textContent = mesazhi.value.length;
+        });
+
+        function duke(poDergohet) {
+            butoni.disabled = poDergohet;
+            butoni.querySelector('.teksti-normal').classList.toggle('d-none', poDergohet);
+            butoni.querySelector('.teksti-duke').classList.toggle('d-none', !poDergohet);
+        }
+
+        forma.addEventListener('submit', function (e) {
+            e.preventDefault();
+            gabimi.classList.add('d-none');
+
+            // Kontrolli i fushave me stilin e Bootstrap-it
+            if (!forma.checkValidity()) {
+                forma.classList.add('was-validated');
+                var ePara = forma.querySelector(':invalid');
+                if (ePara) ePara.focus();
+                return;
+            }
+
+            var te = {};
+            new FormData(forma).forEach(function (vlera, emri) { te[emri] = vlera; });
+            if (te._honey) return; // spam
+            te._subject = 'Mesazh nga faqja: ' + te.Tema + ' (' + te.Emri + ')';
+            delete te._next;
+
+            duke(true);
+            fetch(forma.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(te)
+            })
+                .then(function (p) { return p.json(); })
+                .then(function (r) {
+                    if (String(r.success) !== 'true') throw new Error(r.message || 'gabim');
+                    forma.classList.add('d-none');
+                    sukses.classList.remove('d-none');
+                    sukses.focus();
+                })
+                .catch(function () {
+                    gabimi.classList.remove('d-none');
+                })
+                .then(function () { duke(false); });
+        });
+
+        document.getElementById('mesazhiRi').addEventListener('click', function () {
+            forma.reset();
+            forma.classList.remove('was-validated', 'd-none');
+            numruesi.textContent = '0';
+            sukses.classList.add('d-none');
+            document.getElementById('emri').focus();
+        });
+    }
+
+    /* ---------- 11. Viti në fund të faqes përditësohet vetë ---------- */
     var viti = document.getElementById('viti');
     if (viti) viti.textContent = new Date().getFullYear();
 })();
