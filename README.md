@@ -94,7 +94,7 @@ Projekti
 ├── sitemap.xml         → për Google
 └── assets
     ├── css/styles.css  → i gjithë stili, një skedar
-    ├── cv/             → CV në PDF (shqip dhe anglisht)
+    ├── cv/             → CV në PDF (shqip dhe anglisht); burimi/ ka versionin që ndryshohet
     ├── icons/          → ikonat dhe ikona e faqes
     ├── img/            → fotot dhe karta e ndarjes
     └── readme/         → fotot e këtij README-je

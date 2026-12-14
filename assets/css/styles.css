@@ -652,6 +652,16 @@ footer {
     background-color: #fff;
 }
 
+/* Foto e errët që shihet e plotë */
+.project-image.e-erret {
+    background-color: #404040;
+}
+
+.project-image.e-erret img.i-plote {
+    padding: 0;
+    background-color: #404040;
+}
+
 .project-image img.i-plote {
     object-fit: contain;
     padding: 12px;

@@ -1,0 +1,29 @@
+/* CV për printim në A4. Ndryshohet këtu, pastaj nxirret PDF me Edge. */
+@page { size: A4; margin: 13mm 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 9.6pt; line-height: 1.42; color: #1d2a33; }
+a { color: #056987; text-decoration: none; }
+header { display: flex; align-items: center; gap: 16px; padding-bottom: 10px; border-bottom: 2.5px solid #056987; }
+header img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: center 20%; }
+h1 { margin: 0; font-size: 21pt; line-height: 1.1; color: #033a4b; }
+.roli-kryesor { margin: 2px 0 5px; font-size: 11pt; color: #056987; font-weight: 600; }
+.kontakt { margin: 0; font-size: 8.8pt; color: #4a5a66; }
+h2 { break-after: avoid; page-break-after: avoid; margin: 13px 0 6px; font-size: 10.5pt; letter-spacing: .06em; text-transform: uppercase; color: #056987; border-bottom: 1px solid #d5e3ea; padding-bottom: 2px; }
+p { margin: 0 0 5px; }
+.pune { margin: 0 0 8px; break-inside: avoid; }
+.pune-krye { display: flex; justify-content: space-between; gap: 10px; }
+.pune h3 { margin: 0; font-size: 10pt; }
+.pune .data { white-space: nowrap; color: #4a5a66; font-size: 8.8pt; }
+.pune .vendi { margin: 0 0 2px; color: #4a5a66; }
+ul { margin: 2px 0 0; padding-left: 16px; }
+li { margin: 0 0 1px; }
+.mikpritje { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+.mikpritje td { padding: 1.5px 0; vertical-align: top; border-bottom: 1px dotted #dbe5ea; }
+.mikpritje td:last-child { text-align: right; white-space: nowrap; color: #4a5a66; }
+.dy { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 22px; }
+.etiketa { margin: 0 0 4px; }
+.etiketa b { color: #033a4b; }
+.cert li { margin-bottom: 2px; }
+.cert span { color: #4a5a66; }
+footer { margin-top: 10px; font-size: 8.4pt; color: #4a5a66; }
+.etiketa, .cert { break-inside: avoid; }
