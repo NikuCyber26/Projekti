@@ -1092,6 +1092,11 @@ a.kontakt-karte:hover {
     50% { opacity: 0; }
 }
 
+/* Gjatë shkrimit kursori qëndron i ndezur, pa pulsuar */
+.hero .roli.duke-shkruar::after {
+    animation: none;
+}
+
 /* Titujt e vegjël të seksioneve, me shkrim kodi */
 .mbititull {
     font-family: ui-monospace, "Cascadia Code", "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;

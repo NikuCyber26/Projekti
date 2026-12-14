@@ -261,6 +261,32 @@
     var viti = document.getElementById('viti');
     if (viti) viti.textContent = new Date().getFullYear();
 
+    /* ---------- 11b. Roli në krye shkruhet vetë, shkronjë pas shkronje ----------
+       Lexuesit e ekranit lexojnë kopjen e plotë të fshehur, jo shkronjat një nga një.
+       Pa JavaScript, ose me "pa lëvizje", teksti del i plotë që në fillim. */
+    var roli = document.querySelector('.hero .roli');
+    var roliTeksti = roli ? roli.querySelector('.roli-teksti') : null;
+    if (roliTeksti && !paLevizje) {
+        var tekstiPlote = roliTeksti.textContent;
+        var shkronja = 0;
+        roli.style.minHeight = roli.offsetHeight + 'px'; // që faqja të mos kërcejë ndërsa shkruhet
+        roliTeksti.textContent = '';
+        roli.classList.add('duke-shkruar');
+
+        var shkruaj = function () {
+            shkronja++;
+            roliTeksti.textContent = tekstiPlote.slice(0, shkronja);
+            if (shkronja < tekstiPlote.length) {
+                var germa = tekstiPlote.charAt(shkronja - 1);
+                setTimeout(shkruaj, germa === '·' ? 260 : 45 + Math.random() * 45);
+            } else {
+                roli.classList.remove('duke-shkruar');
+                roli.style.minHeight = '';
+            }
+        };
+        setTimeout(shkruaj, 700);
+    }
+
     /* ---------- 12. Rrjeti i lëvizshëm në krye ----------
        Pika që lëvizin ngadalë dhe lidhen me vija kur afrohen, si nyjet e një rrjeti.
        Ndalet kur kreu nuk duket, që të mos harxhojë bateri.
