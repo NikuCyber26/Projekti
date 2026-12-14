@@ -869,3 +869,79 @@ footer {
         color: #000;
     }
 }
+
+/* Karta me foto të gjerë sipër (Laboratori TIK) */
+.project.foto-lart .project-image img,
+.project.kryesor.foto-lart .project-image img {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    padding: 0;
+}
+
+@media (min-width: 760px) {
+    .project.kryesor.foto-lart {
+        flex-direction: column;
+    }
+
+    .project.kryesor.foto-lart .project-image {
+        flex: none;
+        border-bottom: 1px solid var(--vija, #e3eaef);
+    }
+}
+/* Shfaqja e butë kur bën scroll (e shton faqja.js) */
+.zbulohet {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.zbulohet.duket {
+    opacity: 1;
+    transform: none;
+}
+
+/* Zmadhimi i fotove (e shton faqja.js) */
+img.zmadhohet {
+    cursor: zoom-in;
+}
+
+dialog.zmadhimi {
+    max-width: min(96vw, 1600px);
+    max-height: 94vh;
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+}
+
+dialog.zmadhimi::backdrop {
+    background: rgba(3, 30, 40, .78);
+}
+
+dialog.zmadhimi img {
+    display: block;
+    max-width: 100%;
+    max-height: 94vh;
+    object-fit: contain;
+}
+
+dialog.zmadhimi .mbyll {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .6);
+    color: #fff;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+@media print {
+    .zbulohet { opacity: 1 !important; transform: none !important; }
+}

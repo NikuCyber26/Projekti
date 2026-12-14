@@ -16,7 +16,7 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Pa JavaScript](https://img.shields.io/badge/JavaScript-0_rreshta-555?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-i_vogël-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?style=flat-square&logo=github&logoColor=white)
 
 </div>
@@ -68,7 +68,7 @@
 
 ## ⚡ Pse është e shpejtë
 
-- **Pa JavaScript dhe pa Bootstrap.** Vetëm HTML dhe një skedar CSS.
+- **HTML dhe CSS, me pak JavaScript.** Faqja lexohet e plotë edhe pa JavaScript; ai vetëm i zmadhon fotot me një klik dhe i shfaq pjesët butë kur bën scroll.
 - **Foto të lehta.** Fotoja e profilit u zvogëlua nga 4.5 MB në 68 KB.
 - **Hapet mirë kudo.** Në telefon, menuja rrëshqet anash në një rresht.
 - **Menuja mbetet lart** ndërsa lexon, që të kalosh shpejt nga një pjesë te tjetra.
@@ -97,6 +97,7 @@ Projekti
     ├── cv/             → CV në PDF (shqip dhe anglisht); burimi/ ka versionin që ndryshohet
     ├── icons/          → ikonat dhe ikona e faqes
     ├── img/            → fotot dhe karta e ndarjes
+    ├── js/             → faqja.js (zmadhimi i fotove, lëvizja e butë)
     └── readme/         → fotot e këtij README-je
 ```
 
