@@ -1060,7 +1060,22 @@ a.kontakt-karte:hover {
     .hud-kende { inset: -18px; --gjatesia: 22px; }
 }
 
-/* Kursori që pulson pas rolit, si në terminal */
+/* Roli me shkrim terminali: shenja ">" përpara dhe kursori që pulson pas */
+.hero .roli {
+    font-family: ui-monospace, "Cascadia Code", "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+    font-size: clamp(.92rem, 1.6vw, 1.12rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    color: #9fe6d8;
+}
+
+.hero .roli::before {
+    content: ">";
+    margin-right: .55em;
+    color: #3ee07f;
+    font-weight: 700;
+}
+
 .hero .roli::after {
     content: "";
     display: inline-block;
