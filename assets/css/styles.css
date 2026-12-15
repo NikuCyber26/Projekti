@@ -1558,6 +1558,11 @@ a.kontakt-karte:hover {
     to { transform: scale(1.6); opacity: 0; }
 }
 
+/* Në telefon rreshtat g-5 dilnin 12px jashtë ekranit dhe prisnin butonin e menusë */
+@media (max-width: 991.98px) {
+    .g-5 { --bs-gutter-x: 1.5rem; }
+}
+
 /* Butoni "lart" qëndron mbi WhatsApp-in */
 .lart {
     bottom: 5.2rem;
